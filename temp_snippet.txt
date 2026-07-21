@@ -1,0 +1,905 @@
+4729:                                  activeTab === "review_reports"
+4730-                                    ? "bg-orange-600 text-white font-bold"
+4731-                                    : "hover:bg-slate-800 text-slate-300"
+4732-                                }`}
+4733-                              >
+4734-                                <div className="flex items-center gap-3">
+4735-                                  <CheckCircle className="w-4 h-4 shrink-0 text-orange-400" />
+4736-                                  <span>Verifikasi Laporan</span>
+4737-                                </div>
+4738-                                {incomingReportsToReview.length > 0 && (
+4739-                                  <span className="bg-rose-500 text-white font-mono text-[9px] px-1.5 py-0.5 rounded-full font-bold shrink-0">
+4740-                                    {incomingReportsToReview.length}
+4741-                                  </span>
+4742-                                )}
+4743-                              </button>
+4744-
+4745-                              <button
+4746-                                onClick={() => {
+4747-                                  setActiveTab("rekap_mingguan_bulanan");
+4748-                                  syncDataFromStorage();
+4749-                                }}
+4750-                                className={`w-full flex items-center justify-between px-4 py-3 rounded-lg text-xs font-semibold transition-colors text-left cursor-pointer ${
+4751-                                  activeTab === "rekap_mingguan_bulanan"
+4752-                                    ? "bg-orange-600 text-white font-bold"
+4753-                                    : "hover:bg-slate-800 text-slate-300"
+4754-                                }`}
+4755-                              >
+4756-                                <div className="flex items-center gap-3">
+4757-                                  <CalendarDays className="w-4 h-4 shrink-0 text-orange-400" />
+4758-                                  <span>Rekap Mingguan & Bulanan</span>
+4759-                                </div>
+4760-                              </button>
+4761-
+4762-                              {(currentUser?.jabatan === "Sekretaris" ||
+4763-                                (currentUser?.jabatan === "Kepala Subbagian" &&
+4764-                                  currentUser?.divisi ===
+4765-                                    "Keuangan, Umum, dan Logistik")) && (
+4766-                                <button
+4767-                                  onClick={() => {
+4768-                                    setActiveTab("laporan_pengamanan");
+4769-                                    syncDataFromStorage();
+4770-                                  }}
+4771-                                  className={`w-full flex items-center justify-between px-4 py-3 rounded-lg text-xs font-semibold transition-colors text-left cursor-pointer ${
+4772-                                    activeTab === "laporan_pengamanan"
+4773-                                      ? "bg-orange-600 text-white font-bold"
+4774-                                      : "hover:bg-slate-800 text-slate-300"
+4775-                                  }`}
+4776-                                >
+4777-                                  <div className="flex items-center gap-3">
+4778-                                    <ShieldCheck className="w-4 h-4 shrink-0 text-amber-500" />
+4779-                                    <span>Laporan Pengamanan</span>
+4780-                                  </div>
+4781-                                </button>
+4782-                              )}
+4783-
+4784-                              {currentUser?.jabatan === "Kepala Subbagian" &&
+4785-                                currentUser?.divisi === "Hukum dan SDM" && (
+4786-                                  <button
+4787-                                    onClick={() => {
+4788-                                      setActiveTab(
+4789-                                        "verifikasi_tenaga_pendukung",
+4790-                                      );
+4791-                                      syncDataFromStorage();
+4792-                                    }}
+4793-                                    className={`w-full flex items-center justify-between px-4 py-3 rounded-lg text-xs font-semibold transition-colors text-left cursor-pointer ${
+4794-                                      activeTab ===
+4795-                                      "verifikasi_tenaga_pendukung"
+4796-                                        ? "bg-orange-600 text-white font-bold"
+4797-                                        : "hover:bg-slate-800 text-slate-300"
+4798-                                    }`}
+4799-                                  >
+4800-                                    <div className="flex items-center gap-3">
+4801-                                      <CheckCircle className="w-4 h-4 shrink-0 text-orange-400" />
+4802-                                      <span>Verifikasi Pendukung</span>
+4803-                                    </div>
+4804-                                    {incomingPendukungReportsToReview.length >
+4805-                                      0 && (
+4806-                                      <span className="bg-rose-500 text-white font-mono text-[9px] px-1.5 py-0.5 rounded-full font-bold shrink-0">
+4807-                                        {
+4808-                                          incomingPendukungReportsToReview.length
+4809-                                        }
+4810-                                      </span>
+4811-                                    )}
+4812-                                  </button>
+4813-                                )}
+4814-                            </>
+4815-                          )}
+4816-
+4817-                        <div className="pt-4 px-4 py-2 text-[10px] font-bold text-slate-500 uppercase tracking-widest">
+4818-                          Media & Akun
+4819-                        </div>
+4820-
+4821-                        {!isSuperadmin && (
+4822-                          <>
+4823-                            <button
+4824-                              onClick={() => {
+4825-                                setActiveTab("profile");
+4826-                                setProfileMsg(null);
+4827-                              }}
+4828-                              className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg text-xs font-semibold transition-colors text-left cursor-pointer ${
+4829-                                activeTab === "profile"
+4830-                                  ? "bg-orange-600 text-white font-bold"
+4831-                                  : "hover:bg-slate-800 text-slate-300"
+4832-                              }`}
+4833-                            >
+4834-                              <User className="w-4 h-4 shrink-0 text-orange-400" />
+4835-                              Profil Saya
+4836-                            </button>
+4837-
+4838-                            {/*
+4839-                            <button
+4840-                              onClick={() => {
+4841-                                setActiveTab("galeri_foto");
+4842-                                syncDataFromStorage();
+4843-                              }}
+4844-                              className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg text-xs font-semibold transition-colors text-left cursor-pointer ${
+4845-                                activeTab === "galeri_foto"
+4846-                                  ? "bg-orange-600 text-white font-bold"
+4847-                                  : "hover:bg-slate-800 text-slate-300"
+4848-                              }`}
+4849-                            >
+4850-                              <ImageIcon className="w-4 h-4 shrink-0 text-emerald-400" />
+4851-                              Galeri Foto
+4852-                            </button>
+4853-*/}
+4854-                          </>
+4855-                        )}
+4856-
+4857-                        {/* Secret Superadmin / Operator user management console Tab */}
+4858-                        {(isSuperadmin ||
+4859-                          currentUser?.jabatan === "Operator" || (currentUser?.jabatan as any) === "Admin") && (
+4860-                          <>
+4861-                            <button
+4862-                              onClick={() => {
+4863-                                setActiveTab("jadwal_tugas");
+4864-                                syncDataFromStorage();
+4865-                              }}
+4866-                              className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg text-xs font-bold transition-colors text-left cursor-pointer text-indigo-400 hover:text-indigo-300 ${
+4867-                                activeTab === "jadwal_tugas"
+4868-                                  ? "bg-indigo-950 border border-indigo-500/20 text-indigo-200"
+4869-                                  : "hover:bg-slate-800"
+4870-                              }`}
+4871-                            >
+4872-                              <Calendar className="w-4 h-4 shrink-0 text-indigo-400" />
+4873-                              Jadwal Tugas Khusus
+4874-                            </button>
+4875-                            <button
+4876-                              onClick={() => {
+4877-                                setActiveTab("rekap_presensi");
+4878-                                syncDataFromStorage();
+4879-                              }}
+4880-                              className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg text-xs font-bold transition-colors text-left cursor-pointer text-emerald-400 hover:text-emerald-300 ${
+4881-                                activeTab === "rekap_presensi"
+4882-                                  ? "bg-emerald-950 border border-emerald-500/20 text-emerald-200"
+4883-                                  : "hover:bg-slate-800"
+4884-                              }`}
+4885-                            >
+4886-                              <ShieldCheck className="w-4 h-4 shrink-0 text-emerald-400" />
+4887-                              Rekap Presensi
+4888-                            </button>
+4889-                            <button
+4890-                              onClick={() => {
+4891-                                setActiveTab("superadmin");
+4892-                                syncDataFromStorage();
+4893-                              }}
+4894-                              className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg text-xs font-bold transition-colors text-left cursor-pointer text-red-400 hover:text-red-300 ${
+4895-                                activeTab === "superadmin"
+4896-                                  ? "bg-red-950 border border-red-500/20 text-red-200"
+4897-                                  : "hover:bg-slate-800 text-slate-300"
+4898-                              }`}
+4899-                            >
+4900-                              <Shield className="w-4 h-4 shrink-0 text-red-400" />
+4901-                              {currentUser?.jabatan === "Operator"
+4902-                                ? "Manajemen User & Sandi"
+4903-                                : "Kontrol Sistem"}
+4904-                            </button>
+4905-                          </>
+4906-                        )}
+4907-
+4908-                        <div className="pt-4 px-2">
+4909-                          <button
+4910-                            onClick={handleLogout}
+4911-                            className="w-full flex items-center gap-3 px-4 py-3 hover:bg-slate-800 rounded-lg text-xs text-red-400 font-bold hover:text-red-300 transition-colors text-left cursor-pointer"
+4912-                          >
+4913-                            <LogOut className="w-4 h-4 shrink-0 text-red-400" />
+4914-                            Keluar Akun
+4915-                          </button>
+4916-                        </div>
+4917-                      </div>
+4918-                    </nav>
+4919-
+4920-                    <div className="p-4 bg-slate-950 border-t border-slate-800/80 shrink-0">
+4921-                      <div className="bg-black border border-slate-800 p-2.5 rounded-lg text-center flex items-center justify-center gap-1.5 shadow-md">
+4922-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+4923-                        <span className="font-mono text-[10px] uppercase tracking-wider font-bold text-slate-300">
+4924-                          JyMedia Tama TBK
+4925-                        </span>
+4926-                      </div>
+4927-                    </div>
+4928-                  </div>
+4929-                </aside>
+4930-
+4931-                {/* Content Display Panel (Scrolls viewport) */}
+4932-                <div className="flex-1 flex flex-col min-w-0 overflow-y-auto no-scrollbar relative lg:pb-0 pb-[64px]">
+4933-                  {/* MOBILE BOTTOM NAVIGATION BAR - HIDDEN ON DESKTOP */}
+4934-                  <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-slate-200 px-1 py-1 flex justify-around items-center text-[10px] pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_15px_-3px_rgba(0,0,0,0.05)]">
+4935-                    <button
+4936-                      onClick={() => {
+4937-                        setActiveTab("dashboard");
+4938-                        syncDataFromStorage();
+4939-                        activateFullscreenAndWakeLock();
+4940-                      }}
+4941-                      className={`flex flex-col items-center justify-center w-full py-2 transition-colors ${activeTab === "dashboard" ? "text-orange-600" : "text-slate-500 hover:text-slate-900"}`}
+4942-                    >
+4943-                      <Sliders className="w-5 h-5 mb-0.5" />
+4944-                      <span className="font-semibold">Beranda</span>
+4945-                    </button>
+4946-
+4947-                    {!isSuperadmin && currentUser?.jabatan !== "Operator" && (
+4948-                      <>
+4949-                        <button
+4950-                          onClick={() => {
+4951-                            setActiveTab("presensi_user");
+4952-                            syncDataFromStorage();
+4953-                          }}
+4954-                          className={`flex flex-col items-center justify-center w-full py-2 transition-colors ${activeTab === "presensi_user" ? "text-emerald-600" : "text-slate-500 hover:text-slate-900"}`}
+4955-                        >
+4956-                          <ShieldCheck className="w-5 h-5 mb-0.5" />
+4957-                          <span className="font-semibold">Absen</span>
+4958-                        </button>
+4959-                        <button
+4960-                          onClick={() => {
+4961-                            setActiveTab("reports_list");
+4962-                            syncDataFromStorage();
+4963-                          }}
+4964-                          className={`flex flex-col items-center justify-center w-full py-2 relative transition-colors ${activeTab === "reports_list" ? "text-orange-600" : "text-slate-500 hover:text-slate-900"}`}
+4965-                        >
+4966-                          <FileText className="w-5 h-5 mb-0.5" />
+4967-                          <span className="font-semibold text-center leading-none">
+4968-                            Laporan
+4969-                          </span>
+4970-                          {unreadUserReportsCount > 0 && (
+4971-                            <span className="absolute top-1.5 right-2 sm:right-5 md:right-8 bg-red-500 text-white text-[8px] font-black w-3.5 h-3.5 flex items-center justify-center rounded-full">
+4972-                              {unreadUserReportsCount}
+4973-                            </span>
+4974-                          )}
+4975-                        </button>
+4976-                        <button
+4977-                          onClick={() => {
+4978-                            setActiveTab("tugas_khusus_user");
+4979-                            syncDataFromStorage();
+4980-                          }}
+4981-                          className={`flex flex-col items-center justify-center w-full py-2 relative transition-colors ${activeTab === "tugas_khusus_user" ? "text-amber-500" : "text-slate-500 hover:text-slate-900"}`}
+4982-                        >
+4983-                          <Briefcase className="w-5 h-5 mb-0.5" />
+4984-                          <span className="font-semibold text-center leading-none">
+4985-                            Tugas
+4986-                          </span>
+4987-                        </button>
+4988-                      </>
+4989-                    )}
+4990-
+4991-                    {(isSuperadmin || currentUser?.jabatan === "Operator" || (currentUser?.jabatan as any) === "Admin") && (
+4992-                      <button
+4993-                        onClick={() => {
+4994-                          setActiveTab("rekap_presensi");
+4995-                          syncDataFromStorage();
+4996-                        }}
+4997-                        className={`flex flex-col items-center justify-center w-full py-2 transition-colors ${activeTab === "rekap_presensi" ? "text-emerald-600" : "text-slate-500 hover:text-slate-900"}`}
+4998-                      >
+4999-                        <ShieldCheck className="w-5 h-5 mb-0.5" />
+5000-                        <span className="font-semibold">Absensi</span>
+5001-                      </button>
+5002-                    )}
+5003-                    {(isSuperadmin || currentUser?.jabatan === "Operator" || (currentUser?.jabatan as any) === "Admin") && (
+5004-                      <button
+5005-                        onClick={() => {
+5006-                          setActiveTab("jadwal_tugas");
+5007-                          syncDataFromStorage();
+5008-                        }}
+5009-                        className={`flex flex-col items-center justify-center w-full py-2 transition-colors ${activeTab === "jadwal_tugas" ? "text-indigo-600" : "text-slate-500 hover:text-slate-900"}`}
+5010-                      >
+5011-                        <Calendar className="w-5 h-5 mb-0.5" />
+5012-                        <span className="font-semibold">Jadwal</span>
+5013-                      </button>
+5014-                    )}
+5015-                    {(isSuperadmin || currentUser?.jabatan === "Operator" || (currentUser?.jabatan as any) === "Admin") && (
+5016-                      <button
+5017-                        onClick={() => {
+5018-                          setActiveTab("superadmin");
+5019-                          syncDataFromStorage();
+5020-                        }}
+5021-                        className={`flex flex-col items-center justify-center w-full py-2 transition-colors ${activeTab === "superadmin" ? "text-red-500" : "text-slate-500 hover:text-slate-900"}`}
+5022-                      >
+5023-                        <Shield className="w-5 h-5 mb-0.5" />
+5024-                        <span className="font-semibold">Setelan</span>
+5025-                      </button>
+5026-                    )}
+5027-
+5028-                    {/* Mobile Drawer Menu Toggle (More) */}
+5029-                    <button
+--
+5338:                                    activeTab === "review_reports"
+5339-                                      ? "bg-orange-600 text-white font-bold shadow-md shadow-orange-900/10"
+5340-                                      : "hover:bg-slate-800 text-slate-300"
+5341-                                  }`}
+5342-                                  id="mobile-nav-review"
+5343-                                >
+5344-                                  <div className="flex items-center gap-3">
+5345-                                    <CheckCircle className="w-4 h-4 shrink-0 text-orange-400" />
+5346-                                    <span>Verifikasi Laporan</span>
+5347-                                  </div>
+5348-                                  {incomingReportsToReview.length > 0 && (
+5349-                                    <span className="bg-rose-500 text-white font-mono text-[9px] px-1.5 py-0.5 rounded-full font-bold shrink-0">
+5350-                                      {incomingReportsToReview.length}
+5351-                                    </span>
+5352-                                  )}
+5353-                                </button>
+5354-
+5355-                                <button
+5356-                                  onClick={() => {
+5357-                                    setActiveTab("rekap_mingguan_bulanan");
+5358-                                    setIsMobileMenuOpen(false);
+5359-                                    syncDataFromStorage();
+5360-                                  }}
+5361-                                  className={`w-full flex items-center justify-between px-3.5 py-3 rounded-xl text-xs font-semibold transition-all text-left cursor-pointer ${
+5362-                                    activeTab === "rekap_mingguan_bulanan"
+5363-                                      ? "bg-orange-600 text-white font-bold shadow-md shadow-orange-900/10"
+5364-                                      : "hover:bg-slate-800 text-slate-300"
+5365-                                  }`}
+5366-                                  id="mobile-nav-rekap_mingguan_bulanan"
+5367-                                >
+5368-                                  <div className="flex items-center gap-3">
+5369-                                    <CalendarDays className="w-4 h-4 shrink-0 text-orange-400" />
+5370-                                    <span>Rekap Mingguan & Bulanan</span>
+5371-                                  </div>
+5372-                                </button>
+5373-
+5374-                                {(currentUser?.jabatan === "Sekretaris" ||
+5375-                                  (currentUser?.jabatan ===
+5376-                                    "Kepala Subbagian" &&
+5377-                                    currentUser?.divisi ===
+5378-                                      "Keuangan, Umum, dan Logistik")) && (
+5379-                                  <button
+5380-                                    onClick={() => {
+5381-                                      setActiveTab("laporan_pengamanan");
+5382-                                      setIsMobileMenuOpen(false);
+5383-                                      syncDataFromStorage();
+5384-                                    }}
+5385-                                    className={`w-full flex items-center justify-between px-4 py-3.5 rounded-2xl text-xs font-semibold transition-all cursor-pointer ${
+5386-                                      activeTab === "laporan_pengamanan"
+5387-                                        ? "bg-orange-600 text-white font-bold shadow-md shadow-orange-900/10"
+5388-                                        : "hover:bg-slate-800 text-slate-300"
+5389-                                    }`}
+5390-                                  >
+5391-                                    <div className="flex items-center gap-3">
+5392-                                      <ShieldCheck className="w-4 h-4 shrink-0 text-amber-500" />
+5393-                                      <span>Laporan Pengamanan</span>
+5394-                                    </div>
+5395-                                  </button>
+5396-                                )}
+5397-
+5398-                                {currentUser?.jabatan === "Kepala Subbagian" &&
+5399-                                  currentUser?.divisi === "Hukum dan SDM" && (
+5400-                                    <button
+5401-                                      onClick={() => {
+5402-                                        setActiveTab(
+5403-                                          "verifikasi_tenaga_pendukung",
+5404-                                        );
+5405-                                        setIsMobileMenuOpen(false);
+5406-                                        syncDataFromStorage();
+5407-                                      }}
+5408-                                      className={`w-full flex items-center justify-between px-3.5 py-3 rounded-xl text-xs font-semibold transition-all text-left cursor-pointer ${
+5409-                                        activeTab ===
+5410-                                        "verifikasi_tenaga_pendukung"
+5411-                                          ? "bg-orange-600 text-white font-bold shadow-md shadow-orange-900/10"
+5412-                                          : "hover:bg-slate-800 text-slate-300"
+5413-                                      }`}
+5414-                                      id="mobile-nav-review-pendukung"
+5415-                                    >
+5416-                                      <div className="flex items-center gap-3">
+5417-                                        <CheckCircle className="w-4 h-4 shrink-0 text-orange-400" />
+5418-                                        <span>Verifikasi Pendukung</span>
+5419-                                      </div>
+5420-                                      {incomingPendukungReportsToReview.length >
+5421-                                        0 && (
+5422-                                        <span className="bg-rose-500 text-white font-mono text-[9px] px-1.5 py-0.5 rounded-full font-bold shrink-0">
+5423-                                          {
+5424-                                            incomingPendukungReportsToReview.length
+5425-                                          }
+5426-                                        </span>
+5427-                                      )}
+5428-                                    </button>
+5429-                                  )}
+5430-                              </>
+5431-                            )}
+5432-
+5433-                          <div className="pt-6 pb-4 px-4">
+5434-                            <h3 className="text-[10px] font-semibold text-slate-500 uppercase tracking-widest mb-3">
+5435-                              Pengaturan & Akun
+5436-                            </h3>
+5437-
+5438-                            <div className="space-y-1">
+5439-                              {!isSuperadmin && (
+5440-                                <>
+5441-                                  <button
+5442-                                    onClick={() => {
+5443-                                      setActiveTab("profile");
+5444-                                      setProfileMsg(null);
+5445-                                      setIsMobileMenuOpen(false);
+5446-                                    }}
+5447-                                    className={`w-full flex items-center gap-3.5 px-3 py-2.5 rounded-xl text-sm font-medium transition-all text-left cursor-pointer ${
+5448-                                      activeTab === "profile"
+5449-                                        ? "bg-white/10 text-white"
+5450-                                        : "text-slate-400 hover:bg-white/5 hover:text-slate-200"
+5451-                                    }`}
+5452-                                    id="mobile-nav-profile"
+5453-                                  >
+5454-                                    <User className="w-5 h-5 shrink-0" />
+5455-                                    <span className="flex-1">Profil Saya</span>
+5456-                                  </button>
+5457-
+5458-                                  {/*
+5459-                                  <button
+5460-                                    onClick={() => {
+5461-                                      setActiveTab("galeri_foto");
+5462-                                      setIsMobileMenuOpen(false);
+5463-                                      syncDataFromStorage();
+5464-                                    }}
+5465-                                    className={`w-full flex items-center gap-3.5 px-3 py-2.5 rounded-xl text-sm font-medium transition-all text-left cursor-pointer ${
+5466-                                      activeTab === "galeri_foto"
+5467-                                        ? "bg-white/10 text-white"
+5468-                                        : "text-slate-400 hover:bg-white/5 hover:text-slate-200"
+5469-                                    }`}
+5470-                                  >
+5471-                                    <ImageIcon className="w-5 h-5 shrink-0" />
+5472-                                    <span className="flex-1">Galeri Foto</span>
+5473-                                  </button>
+5474-*/}
+5475-                                </>
+5476-                              )}
+5477-
+5478-                              {(isSuperadmin ||
+5479-                                currentUser?.jabatan === "Operator" || (currentUser?.jabatan as any) === "Admin") && (
+5480-                                <>
+5481-                                  <button
+5482-                                    onClick={() => {
+5483-                                      setActiveTab("rekap_presensi");
+5484-                                      setIsMobileMenuOpen(false);
+5485-                                      syncDataFromStorage();
+5486-                                    }}
+5487-                                    className={`w-full flex items-center gap-3.5 px-3 py-2.5 rounded-xl text-sm font-medium transition-all text-left cursor-pointer ${
+5488-                                      activeTab === "rekap_presensi"
+5489-                                        ? "bg-white/10 text-white"
+5490-                                        : "text-slate-400 hover:bg-white/5 hover:text-slate-200"
+5491-                                    }`}
+5492-                                  >
+5493-                                    <ShieldCheck className="w-5 h-5 shrink-0" />
+5494-                                    <span className="flex-1">
+5495-                                      Rekap Presensi
+5496-                                    </span>
+5497-                                  </button>
+5498-
+5499-                                  <button
+5500-                                    onClick={() => {
+5501-                                      setActiveTab("jadwal_tugas");
+5502-                                      setIsMobileMenuOpen(false);
+5503-                                      syncDataFromStorage();
+5504-                                    }}
+5505-                                    className={`w-full flex items-center gap-3.5 px-3 py-2.5 rounded-xl text-sm font-medium transition-all text-left cursor-pointer ${
+5506-                                      activeTab === "jadwal_tugas"
+5507-                                        ? "bg-white/10 text-white"
+5508-                                        : "text-slate-400 hover:bg-white/5 hover:text-slate-200"
+5509-                                    }`}
+5510-                                  >
+5511-                                    <Calendar className="w-5 h-5 shrink-0" />
+5512-                                    <span className="flex-1">
+5513-                                      Jadwal Tugas Khusus
+5514-                                    </span>
+5515-                                  </button>
+5516-
+5517-                                  <button
+5518-                                    onClick={() => {
+5519-                                      setActiveTab("superadmin");
+5520-                                      setIsMobileMenuOpen(false);
+5521-                                      syncDataFromStorage();
+5522-                                    }}
+5523-                                    className={`w-full flex items-center gap-3.5 px-3 py-2.5 rounded-xl text-sm font-medium transition-all text-left cursor-pointer ${
+5524-                                      activeTab === "superadmin"
+5525-                                        ? "bg-white/10 text-white"
+5526-                                        : "text-slate-400 hover:bg-white/5 hover:text-slate-200"
+5527-                                    }`}
+5528-                                    id="mobile-nav-superadmin"
+5529-                                  >
+5530-                                    <Shield className="w-5 h-5 shrink-0" />
+5531-                                    <span className="flex-1">
+5532-                                      {currentUser?.jabatan === "Operator"
+5533-                                        ? "Manajemen User"
+5534-                                        : "Kontrol Sistem"}
+5535-                                    </span>
+5536-                                  </button>
+5537-                                </>
+5538-                              )}
+5539-                            </div>
+5540-                          </div>
+5541-                        </div>
+5542-
+5543-                        {/* Footer / Sign Out */}
+5544-                        <div
+5545-                          className="p-4 bg-slate-900 border-t border-slate-800 shrink-0"
+5546-                          id="mobile-drawer-footer"
+5547-                        >
+5548-                          <button
+5549-                            onClick={() => {
+5550-                              setIsMobileMenuOpen(false);
+5551-                              handleLogout();
+5552-                            }}
+5553-                            className="w-full flex items-center justify-center gap-3 px-4 py-3 bg-white/5 hover:bg-red-500/10 text-slate-300 hover:text-red-400 transition-all font-medium text-sm border border-white/5 hover:border-red-500/20 rounded-2xl"
+5554-                            id="mobile-nav-logout"
+5555-                          >
+5556-                            <LogOut className="w-5 h-5 shrink-0" />
+5557-                            <span>Keluar Akun</span>
+5558-                          </button>
+5559-                        </div>
+5560-                      </div>
+5561-                    </div>
+5562-                  )}
+5563-
+5564-                  {/* MAIN PAGE VIEW CONTENT */}
+5565-                  <main className="flex-1 overflow-y-auto w-full px-3 sm:px-6 md:px-8 py-4 sm:py-6">
+5566-                    {quotaExceeded && (
+5567-                      <div className="mb-6 bg-amber-50 border border-amber-200 rounded-2xl p-5 shadow-xs text-amber-900 animate-in fade-in duration-300">
+5568-                        <div className="flex items-start gap-4">
+5569-                          <span className="p-2.5 bg-amber-100 text-amber-600 rounded-xl">
+5570-                            <Database className="w-5 h-5 flex-shrink-0" />
+5571-                          </span>
+5572-                          <div className="flex-1 space-y-1.5 min-w-0">
+5573-                            <h3 className="text-sm font-bold font-sans">
+5574-                              Batas Kuota Simpan Database Cloud Terlampaui (Mode
+5575-                              Offline Aktif)
+5576-                            </h3>
+5577-                            <p className="text-xs text-amber-800 leading-relaxed font-sans">
+5578-                              Aplikasi mendeteksi bahwa kuota tulis database
+5579-                              gratis Spark Plan harian Anda sementara ini telah
+5580-                              terlampaui (<strong>RESOURCE_EXHAUSTED</strong>).
+5581-                              Untuk menjamin sistem tetap handal dan data Anda
+5582-                              tidak hilang, aplikasi saat ini berjalan dalam{" "}
+5583-                              <strong>
+5584-                                Mode Cadangan Lokal &amp; Server-Side Recovery
+5585-                              </strong>
+5586-                              . Semua perubahan data disimpan dengan aman di
+5587-                              server backend serta penyimpanan lokal browser
+5588-                              Anda.
+5589-                            </p>
+5590-                            <div className="flex flex-wrap items-center gap-2.5 pt-1.5 font-sans">
+5591-                              <a
+5592-                                href="https://console.firebase.google.com/project/project-014e50b7-b5c6-4e4b-a44/firestore/databases/ai-studio-584747e2-00b7-481e-83d2-9c18bc523195/data?openUpgradeDialog=true"
+5593-                                target="_blank"
+5594-                                rel="noopener noreferrer"
+5595-                                className="inline-flex items-center gap-1 bg-amber-600 text-white text-[11px] font-bold px-3 py-1.5 rounded-lg hover:bg-amber-700 transition"
+5596-                              >
+5597-                                Buka Konsol Database
+5598-                                <ExternalLink className="w-3" />
+5599-                              </a>
+5600-                              <button
+5601-                                onClick={() => {
+5602-                                  safeRemoveItem(window.localStorage, 
+5603-                                    "firestore_quota_exceeded",
+5604-                                  );
+5605-                                  safeRemoveItem(window.localStorage, 
+5606-                                    "firestore_quota_exceeded_time",
+5607-                                  );
+5608-                                  setQuotaExceeded(false);
+5609-                                }}
+5610-                                className="text-amber-800 text-[11px] font-bold border border-amber-200 bg-white px-3 py-1.5 rounded-lg hover:bg-amber-100 transition cursor-pointer"
+5611-                              >
+5612-                                Uji Coba Hubungkan Kembali
+5613-                              </button>
+5614-                            </div>
+5615-                          </div>
+5616-                        </div>
+5617-                      </div>
+5618-                    )}
+5619-
+5620-                    {/* TAB 1: DASHBOARD AND STATS RECAP */}
+5621-                    {(activeTab === "dashboard" ||
+5622-                      activeTab === "dashboard_stats") &&
+5623-                      (() => {
+5624-                        if (isMobile && activeTab === "dashboard") {
+5625-                          return (
+5626-                            <div className="space-y-6">
+5627-                              <MobileLauncher
+5628-                                currentUser={currentUser}
+5629-                                isSuperadmin={isSuperadmin}
+5630-                                setActiveTab={(tab) => {
+5631-                                  setActiveTab(tab);
+5632-                                  if (tab === "dashboard") {
+5633-                                    activateFullscreenAndWakeLock();
+5634-                                  }
+5635-                                  if (window.innerWidth < 768) {
+5636-                                    setIsMobileMenuOpen(false);
+5637-                                  }
+5638-                                }}
+--
+8318:                    {activeTab === "review_reports" && (
+8319-                      <div className="space-y-6 animate-in fade-in-50 duration-200">
+8320-                        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-4">
+8321-                          <div>
+8322-                            <h2 className="font-display font-bold text-lg text-slate-900">
+8323-                              Evaluasi & Verifikasi Laporan Pegawai
+8324-                            </h2>
+8325-                            <p className="text-xs text-slate-500 font-sans">
+8326-                              Menu persetujuan dan verifikasi capaian hasil
+8327-                              kerja staf atau Kasubbag.
+8328-                            </p>
+8329-                          </div>
+8330-                          <div className="flex flex-wrap gap-2 shrink-0">
+8331-                            <button
+8332-                              type="button"
+8333-                              onClick={async () => {
+8334-                                try {
+8335-                                  await Promise.all([fetchAllFromApi(true), fetchNonCoreCollections()]);
+8336-                                  syncDataFromStorage();
+8337-                                  showNotification("Data berhasil diperbarui.", "success");
+8338-                                } catch (e) {
+8339-                                  showNotification("Gagal menyegarkan data.", "error");
+8340-                                }
+8341-                              }}
+8342-                              className="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slate-700 rounded-xl text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5"
+8343-                            >
+8344-                              <RefreshCw className="w-3.5 h-3.5 text-slate-500 animate-hover-spin" />
+8345-                              <span>Segarkan</span>
+8346-                            </button>
+8347-                            <button
+8348-                              type="button"
+8349-                              onClick={handleDownloadIncomingReportsCSV}
+8350-                              className="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-250 rounded-xl text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 self-start md:self-auto shrink-0"
+8351-                            >
+8352-                              <Download className="w-3.5 h-3.5 text-slate-500" />
+8353-                              <span>Unduh Rekap Evaluasi (CSV)</span>
+8354-                            </button>
+8355-                          </div>
+8356-                        </div>
+8357-
+8358-                        {/* Tabs for Antrean vs Hasil */}
+8359-                        <div className="flex border-b border-slate-200 gap-4 mb-4">
+8360-                          <button
+8361-                            onClick={() => setActiveVerificationTab("Antrian")}
+8362-                            className={`px-4 py-3 text-xs font-bold font-sans uppercase tracking-wider border-b-2 transition-colors cursor-pointer ${
+8363-                              activeVerificationTab === "Antrian" 
+8364-                                ? "border-orange-500 text-orange-600" 
+8365-                                : "border-transparent text-slate-500 hover:text-slate-700 hover:border-slate-300"
+8366-                            }`}
+8367-                          >
+8368-                            Antrean Verifikasi ({incomingReportsToReview.length})
+8369-                          </button>
+8370-                          <button
+8371-                            onClick={() => setActiveVerificationTab("Hasil")}
+8372-                            className={`px-4 py-3 text-xs font-bold font-sans uppercase tracking-wider border-b-2 transition-colors cursor-pointer ${
+8373-                              activeVerificationTab === "Hasil" 
+8374-                                ? "border-orange-500 text-orange-600" 
+8375-                                : "border-transparent text-slate-500 hover:text-slate-700 hover:border-slate-300"
+8376-                            }`}
+8377-                          >
+8378-                            Hasil Verifikasi
+8379-                          </button>
+8380-                        </div>
+8381-
+8382-                        {activeVerificationTab === "Antrian" && (
+8383-                          <>
+8384-                            {incomingReportsToReview.length === 0 ? (
+8385-                          <div className="bg-white border border-slate-200 p-12 text-center rounded-2xl">
+8386-                            <CheckCircle className="w-12 h-12 text-emerald-500 mx-auto mb-3" />
+8387-                            <p className="text-slate-800 font-bold text-sm">
+8388-                              Semua Laporan Selesai Diverifikasi.
+8389-                            </p>
+8390-                            <p className="text-xs text-slate-400 mt-1">
+8391-                              Belum ada laporan masuk dari staf divisi Anda yang
+8392-                              butuh tindak lanjut saat ini.
+8393-                            </p>
+8394-                          </div>
+8395-                        ) : (
+8396-                          <div className="grid grid-cols-1 gap-4">
+8397-                            {incomingReportsToReview.map((rep) => (
+8398-                              <div
+8399-                                key={rep.id}
+8400-                                className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs flex flex-col md:flex-row gap-5 justify-between"
+8401-                              >
+8402-                                <div className="flex-1 min-w-0 space-y-3.5">
+8403-                                  <div className="flex items-center gap-2">
+8404-                                    <span className="text-[10px] text-slate-500 font-bold font-mono">
+8405-                                      PENGIRIM: {rep.authorName} (
+8406-                                      {rep.authorRole})
+8407-                                    </span>
+8408-                                    <span className="text-[10px] text-slate-300">
+8409-                                      •
+8410-                                    </span>
+8411-                                    <span className="text-[10px] text-orange-600 font-medium font-sans">
+8412-                                      {rep.authorDivisi || "Manajemen Pimpinan"}
+8413-                                    </span>
+8414-                                  </div>
+8415-
+8416-                                  <h3 className="font-bold text-slate-900 text-sm font-sans mb-1 leading-snug">
+8417-                                    {rep.judul}
+8418-                                  </h3>
+8419-
+8420-                                  {rep.isRekap && rep.rekapData ? (
+8421-                                    <div className="mt-4 border border-slate-200 rounded-xl overflow-hidden bg-white">
+8422-                                      <div className="overflow-x-auto">
+8423-                                        <table className="w-full text-left text-[10px] min-w-[600px]">
+8424-                                          <thead className="bg-slate-50 border-b border-slate-200">
+8425-                                            <tr>
+8426-                                              <th className="px-3 py-2 font-bold text-slate-700 w-8 text-center">
+8427-                                                No
+8428-                                              </th>
+8429-                                              <th className="px-3 py-2 font-bold text-slate-700 w-48">
+8430-                                                Judul Capaian
+8431-                                              </th>
+8432-                                              <th className="px-3 py-2 font-bold text-slate-700">
+8433-                                                Uraian Detail
+8434-                                              </th>
+8435-                                              <th className="px-3 py-2 font-bold text-slate-700 w-24 text-center">
+8436-                                                Data Dukung
+8437-                                              </th>
+8438-                                              <th className="px-3 py-2 font-bold text-slate-700 w-24 text-center">
+8439-                                                Dokumentasi
+8440-                                              </th>
+8441-                                            </tr>
+8442-                                          </thead>
+8443-                                          <tbody className="divide-y divide-slate-100">
+8444-                                            {rep.rekapData.map(
+8445-                                              (row: any, idx: number) => (
+8446-                                                <tr
+8447-                                                  key={idx}
+8448-                                                  className="hover:bg-slate-50"
+8449-                                                >
+8450-                                                  <td className="px-3 py-2 text-center text-slate-500">
+8451-                                                    {row.no}
+8452-                                                  </td>
+8453-                                                  <td className="px-3 py-2 text-slate-700">
+8454-                                                    {row.judulCapaian}
+8455-                                                  </td>
+8456-                                                  <td className="px-3 py-2 text-slate-600 whitespace-pre-wrap">
+8457-                                                    {row.uraianDetail}
+8458-                                                  </td>
+8459-                                                  <td className="px-3 py-2 text-center">
+8460-                                                    {row.dataDukung &&
+8461-                                                    row.dataDukung !== "-" ? (
+8462-                                                      <a
+8463-                                                        href={row.dataDukung}
+8464-                                                        target="_blank"
+8465-                                                        rel="noopener noreferrer"
+8466-                                                        className="text-blue-600 hover:underline font-bold"
+8467-                                                      >
+8468-                                                        File
+8469-                                                      </a>
+8470-                                                    ) : (
+8471-                                                      <span className="text-slate-400">
+8472-                                                        -
+8473-                                                      </span>
+8474-                                                    )}
+8475-                                                  </td>
+8476-                                                  <td className="px-3 py-2 text-center">
+8477-                                                    {row.dokumentasi ? (
+8478-                                                      <a
+8479-                                                        href={row.dokumentasi}
+8480-                                                        target="_blank"
+8481-                                                        rel="noopener noreferrer"
+8482-                                                        className="text-emerald-600 hover:underline font-bold"
+8483-                                                      >
+8484-                                                        Foto
+8485-                                                      </a>
+8486-                                                    ) : (
+8487-                                                      <span className="text-slate-400">
+8488-                                                        -
+8489-                                                      </span>
+8490-                                                    )}
+8491-                                                  </td>
+8492-                                                </tr>
+8493-                                              ),
+8494-                                            )}
+8495-                                          </tbody>
+8496-                                        </table>
+8497-                                      </div>
+8498-                                    </div>
+8499-                                  ) : (
+8500-                                    <>
+8501-                                      <ExpandableText text={rep.uraian} externalLinks={rep.externalLinks} />
+8502-                                      <AttachedDocuments reportId={rep.id} />
+8503-                                    </>
+8504-                                  )}
+8505-
+8506-                                  <div className="bg-slate-50 border border-slate-100 p-3 rounded-xl space-y-2 text-xs">
+8507-                                    <p className="text-[11px] text-slate-700">
+8508-                                      <strong className="text-slate-900">
+8509-                                        Output Terlapor:
+8510-                                      </strong>{" "}
+8511-                                      {rep.output}
+8512-                                    </p>
+8513-                                    {rep.catatanPenahbisan && (
+8514-                                      <p className="text-[11px] text-slate-700">
+8515-                                        <strong className="text-slate-900">
+8516-                                          Butir Handover Jaga / Security:
+8517-                                        </strong>{" "}
+8518-                                        {rep.catatanPenahbisan}
+8519-                                      </p>
+8520-                                    )}
+8521-
+8522-                                    {/* Attachement links */}
+8523-                                    <div className="flex flex-wrap gap-3 pt-2 text-[10px] font-mono">
+8524-                                      {rep.dokumenData ? (
+8525-                                        <a
+8526-                                          href={`/api/file/download?collection=laporan_harian&id=${rep.id}&field=dokumenData&nama=${encodeURIComponent(rep.dokumenName || "Dokumen_Dukung")}`}
+8527-                                          className="text-orange-600 hover:underline font-bold"
+8528-                                          title="Klik untuk mendownload"
+8529-                                        >
+8530-                                          📎 Download:{" "}
+8531-                                          {rep.dokumenName || "Dokumen"}
+8532-                                        </a>
+8533-                                      ) : null}
+8534-                                      {rep.fotoData ? (
+8535-                                        <a
+8536-                                          href={`/api/file/download?collection=laporan_harian&id=${rep.id}&field=fotoData&nama=${encodeURIComponent(rep.fotoName || "Foto_Dokumentasi")}`}
+8537-                                          className="text-amber-700 font-bold bg-amber-50 px-2 py-0.5 rounded border border-amber-100 hover:bg-amber-100/70 transition-all cursor-pointer decoration-none inline-flex items-center gap-1"
+8538-                                          title="Klik untuk mendownload foto"
+8539-                                        >
+8540-                                          🖼️ Download Foto:{" "}
+8541-                                          {rep.fotoName || "Foto"}
+8542-                                        </a>
+8543-                                      ) : null}
+8544-                                    </div>
+8545-                                  </div>
+8546-
+8547-                                  {rep.fotoData && (
+8548-                                    <div className="pt-2">
+8549-                                      <p className="text-[10px] font-bold text-slate-400 mb-1">
+8550-                                        Bukti Foto Dokumentasi:
+8551-                                      </p>
+8552-                                      <img
+8553-                                        src={
+8554-                                          rep.fotoThumbUrl ||
+8555-                                          getGoogleDrivePreviewUrl(rep.fotoData)
+8556-                                        }
+8557-                                        alt="Visual proof"
+8558-                                        className="w-56 h-36 object-cover rounded-xl border border-slate-250 shadow-xs bg-slate-100 cursor-pointer"
+8559-                                        onClick={() =>
+8560-                                          window.open(rep.fotoData!, "_blank")
+8561-                                        }
+8562-                                        title="Klik untuk memuat data penuh / file ukuran asli"
+8563-                                      />
+8564-                                    </div>
+8565-                                  )}
+8566-                                </div>
+8567-
+8568-                                {/* Interactive Verification Checklist Box */}
+8569-                                <div className="w-full md:w-80 bg-orange-50/45 border border-orange-100 rounded-2xl p-5 shrink-0 flex flex-col justify-between">
+8570-                                  <form
+8571-                                    onSubmit={(e) => {
+8572-                                      e.preventDefault();
+8573-                                    }}
+8574-                                    className="space-y-4"
+8575-                                  >
+8576-                                    <h4 className="font-bold text-slate-800 text-xs uppercase tracking-wider font-mono border-b border-orange-100 pb-2 flex items-center gap-1">
+8577-                                      <Send className="w-3.5 h-3.5 text-orange-500" />
+8578-                                      Verifikasi Laporan
+8579-                                    </h4>
+8580-
+8581-                                    {/* Give Star Rating */}
+8582-                                    <div>
+8583-                                      <span className="block text-[10px] font-bold text-slate-500 uppercase tracking-wide mb-1.5">
+8584-                                        Berikan Penilaian (Rating) <span className="text-red-500">*</span>
+8585-                                      </span>
+8586-                                      <div className="flex items-center gap-1.5">
+8587-                                        {[1, 2, 3, 4, 5].map((star) => (
+8588-                                          <button
+8589-                                            type="button"
+8590-                                            key={star}
+8591-                                            onClick={() =>
+8592-                                              setReviewRatings((prev) => ({
+8593-                                                ...prev,
+8594-                                                [rep.id]: star,
+8595-                                              }))
+8596-                                            }
+8597-                                            className="p-1 hover:scale-115 transition-transform cursor-pointer"
+8598-                                          >
+8599-                                            <Star
+8600-                                              className={`w-6 h-6 ${
+8601-                                                star <= (reviewRatings[rep.id] || 0)
+8602-                                                  ? "fill-amber-400 text-amber-500"
+8603-                                                  : "text-slate-300 hover:text-amber-300"
+8604-                                              }`}
+8605-                                            />
+8606-                                          </button>
+8607-                                        ))}
+8608-                                      </div>
+8609-                                    </div>
+8610-
+8611-                                    {/* Review Notes */}
+8612-                                    <div>
+8613-                                      <span className="block text-[10px] font-bold text-slate-500 uppercase tracking-wide mb-1">
+8614-                                        Berikan Catatan / Keterangan Revisi
+8615-                                      </span>
+8616-                                      <textarea
+8617-                                        value={reviewNotesMap[rep.id] || ""}
+8618-                                        onChange={(e) =>

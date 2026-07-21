@@ -1,0 +1,80 @@
+{
+  "sendTime": "10:00",
+  "userSettings": {
+    "user-a11fexkl1": false,
+    "user-b33a9433fa": false,
+    "user-f7f0ab4d99": false,
+    "user-4bvgh7fyt": false,
+    "user-ktmbctec1": false,
+    "user-b4cwa0fla": false,
+    "user-8157437c2c": false,
+    "user-qvj3h1smk": false,
+    "user-20a094nn4": false,
+    "user-qlqjzz3ul": false,
+    "user-ab99ced8f6": false,
+    "user-46smgvopt": false,
+    "user-zbp43iyqp": false,
+    "user-g2vq2vqh1": false,
+    "user-2cf5cbf1b0": false,
+    "user-7b51af3ad4": false,
+    "user-3f9db4f584": false,
+    "user-b2hknjaqm": false,
+    "user-zqc0247q4": false,
+    "user-zz8ppgihj": false,
+    "user-afe6c9b6c7": false,
+    "user-19386a30eb": false,
+    "user-8bje05ph2": false,
+    "user-64d756552d": false,
+    "user-bu7ciqdzf": false,
+    "user-o3sc1tswt": false,
+    "user-sdvvdkzap": false,
+    "user-kcstqvbyj": false,
+    "user-3qnod0p95": false,
+    "user-1641127c0c": false,
+    "user-zmt3gcxuv": true,
+    "user-55c5e7110b": true,
+    "user-c0gle499j": false,
+    "user-a6765e34b8": false,
+    "user-40ppzng4s": false,
+    "user-swbm6bq0e": false,
+    "user-0db59278b0": false,
+    "user-iontkk9oy": false
+  },
+  "seragam": "",
+  "daysBefore": 1,
+  "enabled": true,
+  "seragamRules": {
+    "daily": {
+      "Rabu": "PDH Hitam, Celana Khaky ",
+      "Selasa": "PDH Biru Dongker, Celana Khaky ",
+      "Senin": "PDH Putih, bawahan abu-abu.",
+      "Minggu": "",
+      "Kamis": "",
+      "Jumat": "",
+      "Sabtu": ""
+    },
+    "weekly": {
+      "1": "",
+      "2": "",
+      "3": "",
+      "4": "",
+      "5": ""
+    },
+    "seragamTunggal": "",
+    "specialDates": {
+      "17": "KORPRI"
+    },
+    "mode": "kustom",
+    "weeklyDays": {
+      "Jumat_1": "Batik Keris Motif Pascal dengan bawahan Gelap ",
+      "Kamis_2": "Hem/Baju Orange – Celana Gelap ",
+      "Jumat_3": "Batik Keris Motif Pascal dengan bawahan Gelap ",
+      "Kamis_3": "Hem/Baju Hijau Army– Celana Gelap ",
+      "Kamis_1": "Hem/Baju Hijau Army– Celana Gelap ",
+      "Jumat_4": "Batik Keris Motif Uler dengan bawahan Gelap",
+      "Jumat_2": "Batik Keris Motif Uler dengan bawahan Gelap",
+      "Kamis_4": "Hem/Baju Orange – Celana Gelap "
+    },
+    "useCustom": true
+  }
+}

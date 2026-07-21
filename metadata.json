@@ -1,0 +1,14 @@
+{
+  "name": "App Mete Wonogiri v0.8",
+  "description": "Mete wonogiri adalah aplikasi untuk mengkompulir laporan harian pegawai sebagai Capaian output harian pegawai",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation",
+    "screen-wake-lock",
+    "fullscreen"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User profile document containing personnel definitions",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "username": { "type": "string" },
+        "namaLengkap": { "type": "string" },
+        "jabatan": { "type": "string" },
+        "divisi": { "type": "string" },
+        "email": { "type": "string" },
+        "fotoProfile": { "type": "string" },
+        "registeredAt": { "type": "string" }
+      },
+      "required": ["id", "username", "namaLengkap", "jabatan"]
+    },
+    "Report": {
+      "title": "Laporan Harian",
+      "description": "Staff daily reports and verifications",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorRole": { "type": "string" },
+        "tanggal": { "type": "string" },
+        "judul": { "type": "string" },
+        "uraian": { "type": "string" },
+        "status": { "type": "string" }
+      },
+      "required": ["id", "userId", "authorName", "tanggal", "judul", "status"]
+    },
+    "DriveLog": {
+      "title": "DevDriveLog",
+      "description": "Logs for Google Drive synchronization operations",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "tanggal": { "type": "string" },
+        "fileName": { "type": "string" },
+        "fileType": { "type": "string" },
+        "status": { "type": "string" }
+      },
+      "required": ["id", "tanggal", "fileName", "status"]
+    },
+    "KepegawaianDoc": {
+      "title": "Dokumen Kepegawaian",
+      "description": "File metadata for employee documents",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "namaDokumen": { "type": "string" },
+        "tipeDokumen": { "type": "string" },
+        "fileName": { "type": "string" }
+      },
+      "required": ["id", "userId", "namaDokumen", "tipeDokumen", "fileName"]
+    },
+    "ChatMessage": {
+      "title": "Chat Message",
+      "description": "Real-time communication chat messages",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "message": { "type": "string" },
+        "tanggal": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "message", "tanggal"]
+    },
+    "WhatsAppConfig": {
+      "title": "Configurasi WhatsApp",
+      "description": "Configuration settings for WhatsApp Gateway Fonnte",
+      "type": "object",
+      "properties": {
+        "enabledCreds": { "type": "boolean" },
+        "enabledReset": { "type": "boolean" },
+        "gatewayUrl": { "type": "string" },
+        "gatewayToken": { "type": "string" },
+        "sessionStatus": { "type": "string" },
+        "sessionNumber": { "type": "string" }
+      }
+    },
+    "WhatsAppGroup": {
+      "title": "Group WhatsApp",
+      "description": "WhatsApp broadcast targeting groups",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "type": { "type": "string" }
+      },
+      "required": ["id", "name"]
+    },
+    "WhatsAppSchedule": {
+      "title": "Jadwal WhatsApp",
+      "description": "Schedules for automated or broadcast WhatsApp delivery",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "groupId": { "type": "string" },
+        "message": { "type": "string" },
+        "scheduledTime": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "message", "scheduledTime", "status"]
+    },
+    "DeletedIds": {
+      "title": "Tombstone Ledger",
+      "description": "Ledger of globally deleted record IDs to prevent resurrection",
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "LogoGalleryItem": {
+      "title": "Logo Gallery Item",
+      "description": "Custom logo uploaded to the gallery",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "html": { "type": "string" },
+        "url": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "html"]
+    },
+    "LogoSchedule": {
+      "title": "Logo Schedule",
+      "description": "Daily automated custom logo rotation schedule settings",
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "schedule": {
+          "type": "object",
+          "properties": {
+            "Sunday": { "type": "string" },
+            "Monday": { "type": "string" },
+            "Tuesday": { "type": "string" },
+            "Wednesday": { "type": "string" },
+            "Thursday": { "type": "string" },
+            "Friday": { "type": "string" },
+            "Saturday": { "type": "string" }
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profiles collection"
+    },
+    "/reports/{reportId}": {
+      "schema": "Report",
+      "description": "Daily reports collection"
+    },
+    "/logs/{logId}": {
+      "schema": "DriveLog",
+      "description": "Drive synchronization logs"
+    },
+    "/kepegawaian/{docId}": {
+      "schema": "KepegawaianDoc",
+      "description": "Kepegawaian documents metadata"
+    },
+    "/chats/{chatId}": {
+      "schema": "ChatMessage",
+      "description": "Active coordination chats"
+    },
+    "/messages/{messageId}": {
+      "schema": "ChatMessage",
+      "description": "KPU Live Chat messages"
+    },
+    "/chats_deleted/{chatId}": {
+      "schema": "ChatMessage",
+      "description": "History of deleted chat messages"
+    },
+    "/wa_groups/{groupId}": {
+      "schema": "WhatsAppGroup",
+      "description": "WhatsApp broadcast communication groups"
+    },
+    "/wa_schedules/{scheduleId}": {
+      "schema": "WhatsAppSchedule",
+      "description": "Scheduled WhatsApp deliveries"
+    },
+    "/deleted_ids/{docId}": {
+      "schema": "DeletedIds",
+      "description": "Globally deleted record IDs track log"
+    },
+    "/whatsapp_config/{configId}": {
+      "schema": "WhatsAppConfig",
+      "description": "WhatsApp Fonnte gateway configuration"
+    },
+    "/logo_gallery/{logoId}": {
+      "schema": "LogoGalleryItem",
+      "description": "Collection of uploaded custom logos"
+    },
+    "/logo_schedule/{scheduleId}": {
+      "schema": "LogoSchedule",
+      "description": "Rotation configuration schedule for custom logos"
+    }
+  }
+}

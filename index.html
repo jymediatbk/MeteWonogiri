@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Prevent benign Vite / WebSocket HMR errors from popping up as red banners in development -->
+    <script>
+      window.addEventListener('unhandledrejection', function(event) {
+        var reason = event.reason;
+        var reasonStr = '';
+        if (reason) {
+          if (typeof reason === 'string') {
+            reasonStr = reason;
+          } else if (reason.message) {
+            reasonStr = reason.message;
+          } else {
+            try {
+              reasonStr = JSON.stringify(reason);
+            } catch(e) {
+              reasonStr = String(reason);
+            }
+          }
+        }
+        var isViteBenign = reasonStr && (
+          reasonStr.indexOf('WebSocket') !== -1 ||
+          reasonStr.indexOf('websocket') !== -1 ||
+          reasonStr.indexOf('vite') !== -1 ||
+          reasonStr.indexOf('HMR') !== -1 ||
+          reasonStr.indexOf('ws://') !== -1 ||
+          reasonStr.indexOf('wss://') !== -1
+        );
+        if (isViteBenign) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      });
+      window.addEventListener('error', function(event) {
+        var messageStr = event.message || '';
+        var isViteBenignMsg = messageStr && (
+          messageStr.indexOf('websocket') !== -1 ||
+          messageStr.indexOf('WebSocket') !== -1 ||
+          messageStr.indexOf('vite') !== -1 ||
+          messageStr.indexOf('HMR') !== -1 ||
+          messageStr.indexOf('ws://') !== -1 ||
+          messageStr.indexOf('wss://') !== -1
+        );
+        if (isViteBenignMsg) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      });
+    </script>
+    
+    <!-- Primary Meta Tags -->
+    <title>App Mete Wonogiri v0.8</title>
+    <meta name="title" content="App Mete Wonogiri v0.8" />
+    <meta name="description" content="Aplikasi Manajemen dan Evaluasi Tenaga Elektronik (Mete) KPU Kabupaten Wonogiri." />
+
+    <!-- Open Graph / WhatsApp / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mete-wonogiri.com/" />
+    <meta property="og:title" content="App Mete Wonogiri v0.8" />
+    <meta property="og:description" content="Aplikasi Manajemen dan Evaluasi Tenaga Elektronik KPU Kabupaten Wonogiri." />
+    <!-- Uncomment and change path to your logo when deployed -->
+    <!-- <meta property="og:image" content="/kpu-logo.png" /> -->
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="App Mete Wonogiri v0.8" />
+    <meta property="twitter:description" content="Aplikasi Manajemen dan Evaluasi Tenaga Elektronik KPU Kabupaten Wonogiri." />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

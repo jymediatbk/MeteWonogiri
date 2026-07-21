@@ -1,0 +1,41 @@
+[
+  {
+    "tanggal": "2026-04-09",
+    "id": "st_1782389972798",
+    "nomor": "21/RT.02.1-ST/3312/2026",
+    "judul": "Work From Home/WFH",
+    "createdAt": 1782389972800,
+    "jadwalIds": [
+      "jdw_1782389972800"
+    ],
+    "isActive": false,
+    "fileName": "ST WFH-WFO.pdf",
+    "fileData": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FDokumen%2F2026-06-25%2Fst_wfh_wfo_1782389965922.pdf?alt=media&token=0631424a-5132-4c30-9b29-21377546466f"
+  },
+  {
+    "id": "st_1782609692520",
+    "tanggal": "2026-07-01",
+    "nomor": "21/RT.02.1-ST/3312/2026",
+    "createdAt": 1782609692520,
+    "judul": "PELAYANAN PUBLIK DI MALL PELAYANAN PUBLIK ( MPP )",
+    "jadwalIds": [
+      "jdw_1782609459347"
+    ],
+    "isActive": true,
+    "fileName": "JADWAL WFH DAN JAGA MPP.pdf",
+    "fileData": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FDokumen%2F2026-06-28%2Fjadwal_wfh_dan_jaga_mpp_1782609685876.pdf?alt=media&token=e9891e88-ddf8-4d08-a739-55f153d3325a"
+  },
+  {
+    "fileName": "JADWAL WFH DAN JAGA MPP.pdf",
+    "fileData": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FDokumen%2F2026-06-28%2Fjadwal_wfh_dan_jaga_mpp_1782647573791.pdf?alt=media&token=d60415ff-1e6b-45a8-aa3c-7162e0cfa4f2",
+    "jadwalIds": [
+      "jdw_1782644261215"
+    ],
+    "isActive": true,
+    "nomor": " 21/RT.02.1-ST/3312/2026 WFH",
+    "createdAt": 1782647581405,
+    "judul": "Work From Home/WFH",
+    "id": "st_1782647581405",
+    "tanggal": "2026-06-28"
+  }
+]

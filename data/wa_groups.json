@@ -1,0 +1,92 @@
+[
+  {
+    "id": "wa-group-37253896",
+    "memberIds": [
+      "user-20a094nn4",
+      "user-3qnod0p95",
+      "user-46smgvopt",
+      "user-4bvgh7fyt",
+      "user-afe6c9b6c7",
+      "user-bu7ciqdzf",
+      "user-iontkk9oy",
+      "user-o3sc1tswt",
+      "user-qlqjzz3ul",
+      "user-qvj3h1smk",
+      "user-zmt3gcxuv"
+    ],
+    "type": "regular",
+    "description": "",
+    "name": "PPPK"
+  },
+  {
+    "description": "",
+    "name": "PKL",
+    "type": "pendukung",
+    "id": "wa-group-7f716097",
+    "memberIds": [
+      "user-4b02c29d10",
+      "user-608698c7b3",
+      "user-6a1cfb77ea",
+      "user-6de081c793",
+      "user-783f7f9f98",
+      "user-8d7d4585ff",
+      "user-bf070dd003",
+      "user-c49173b579",
+      "user-caa8ffa94c",
+      "user-ec302b0fcc",
+      "user-f4sitlqtx",
+      "user-ff61311407"
+    ]
+  },
+  {
+    "type": "regular",
+    "description": "ser",
+    "name": "Drive",
+    "id": "wa-group-950ac32f",
+    "memberIds": [
+      "user-20a094nn4",
+      "user-2cf5cbf1b0",
+      "user-3f9db4f584",
+      "user-3qnod0p95",
+      "user-40ppzng4s",
+      "user-46smgvopt",
+      "user-4bvgh7fyt",
+      "user-8bje05ph2",
+      "user-afe6c9b6c7",
+      "user-b2hknjaqm",
+      "user-bu7ciqdzf",
+      "user-c0gle499j",
+      "user-g2vq2vqh1",
+      "user-iontkk9oy",
+      "user-kcstqvbyj",
+      "user-ktmbctec1",
+      "user-o3sc1tswt",
+      "user-qlqjzz3ul",
+      "user-qvj3h1smk",
+      "user-sdvvdkzap",
+      "user-swbm6bq0e",
+      "user-zbp43iyqp",
+      "user-zmt3gcxuv",
+      "user-zqc0247q4",
+      "user-zz8ppgihj",
+      "user-b4cwa0fla"
+    ]
+  },
+  {
+    "type": "pendukung",
+    "name": "Pendukung",
+    "description": "",
+    "id": "wa-group-c56080a3",
+    "memberIds": [
+      "user-4b02c29d10",
+      "user-608698c7b3",
+      "user-6a1cfb77ea",
+      "user-6de081c793",
+      "user-783f7f9f98",
+      "user-8d7d4585ff",
+      "user-c49173b579",
+      "user-caa8ffa94c",
+      "user-ff61311407"
+    ]
+  }
+]

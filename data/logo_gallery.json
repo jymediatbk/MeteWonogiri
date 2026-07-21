@@ -1,0 +1,23 @@
+[
+  {
+    "html": "<img src=\"https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-07-10%2Fmetewonogiri_1783650623005.webp?alt=media&token=fddbb2b7-1d8d-4841-9d73-179d7ff6084b\" alt=\"Logo\" style=\"max-height: 50px;\" />",
+    "id": "logo_1783650624683",
+    "createdAt": "2026-07-10T02:30:24.683Z",
+    "name": "Metewonogiri.jpg",
+    "url": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-07-10%2Fmetewonogiri_1783650623005.webp?alt=media&token=fddbb2b7-1d8d-4841-9d73-179d7ff6084b"
+  },
+  {
+    "name": "1627539868logo-kpu.png",
+    "url": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-07-10%2F1627539868logo_kpu_1783689874582.webp?alt=media&token=38671d68-95ef-49f7-b7b8-7bfa62a5babc",
+    "createdAt": "2026-07-10T13:24:38.600Z",
+    "html": "<img src=\"https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-07-10%2F1627539868logo_kpu_1783689874582.webp?alt=media&token=38671d68-95ef-49f7-b7b8-7bfa62a5babc\" alt=\"Logo\" style=\"width: 100%; height: 100%; object-fit: contain;\" />",
+    "id": "logo_1783689878600"
+  },
+  {
+    "createdAt": "2026-07-10T13:41:31.507Z",
+    "url": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-07-10%2Flogopng_1783690887424.webp?alt=media&token=adabe9df-822b-4ae1-b442-9a31b7dc4493",
+    "name": "logoPNG.png",
+    "html": "<img src=\"https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-07-10%2Flogopng_1783690887424.webp?alt=media&token=adabe9df-822b-4ae1-b442-9a31b7dc4493\" alt=\"Logo\" style=\"width: 100%; height: 100%; object-fit: contain;\" />",
+    "id": "logo_1783690891507"
+  }
+]

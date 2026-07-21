@@ -1,0 +1,46 @@
+[
+  {
+    "description": "",
+    "title": "Folder Podcast",
+    "id": "alb_1782315414069",
+    "privacy": "public",
+    "coverUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Finniin_thumb_1782592370311.webp?alt=media&token=0dde3fc8-43be-4fb4-9651-c0e9aaf0237c",
+    "userId": "user-zmt3gcxuv",
+    "customDate": "2026-06-24",
+    "targetRole": "pegawai",
+    "createdAt": "2026-06-24T15:36:54.069Z"
+  },
+  {
+    "title": "Ini Podcast ",
+    "description": "“Pancasila Di Tengah Social Media”",
+    "id": "alb_1782469305840",
+    "privacy": "private",
+    "coverUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-26%2F22d06655_c3c2_4985_bfee_e5ad202de9c0_thumb_1782469389443.webp?alt=media&token=0ff670e9-87c0-4fef-a762-3423ddef4960",
+    "createdAt": "2026-06-26T10:21:45.840Z",
+    "targetRole": "pegawai",
+    "customDate": "2026-06-26",
+    "userId": "user-3qnod0p95"
+  },
+  {
+    "privacy": "private",
+    "coverUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Fgemini_generated_image_1ukw3r1ukw3r1ukw_thumb_1782593415850.webp?alt=media&token=e35ba88e-263b-4c85-9c15-5ef83e72057a",
+    "customDate": "2026-06-27",
+    "userId": "user-zmt3gcxuv",
+    "createdAt": "2026-06-27T20:49:19.084Z",
+    "targetRole": "pegawai",
+    "description": "",
+    "title": "Fotoku",
+    "id": "alb_1782593359084"
+  },
+  {
+    "id": "alb_1782809391228",
+    "description": "",
+    "title": "Tanya Kenapa",
+    "userId": "user-3qnod0p95",
+    "customDate": "2026-06-30",
+    "createdAt": "2026-06-30T08:49:51.228Z",
+    "targetRole": "pegawai",
+    "privacy": "private",
+    "coverUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-30%2Fwhatsapp_image_2026_06_30_at_15_thumb_1782809407539.webp?alt=media&token=9d5a63a9-9248-4e89-b844-6e5d2af0f64a"
+  }
+]

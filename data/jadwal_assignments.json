@@ -1,0 +1,920 @@
+[
+  {
+    "userId": "user-0db59278b0",
+    "date": "2026-06-26",
+    "jadwalId": "jdw_1782389972800",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-0db59278b0_2026-06-26_jdw_1782389972800"
+  },
+  {
+    "id": "user-0db59278b0_2026-07-03_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "userId": "user-0db59278b0",
+    "date": "2026-07-03"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "MPP",
+    "id": "user-0db59278b0_2026-07-14_jdw_1782609459347",
+    "date": "2026-07-14",
+    "userId": "user-0db59278b0"
+  },
+  {
+    "userId": "user-0db59278b0",
+    "date": "2026-07-17",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-0db59278b0_2026-07-17_jdw_1782644261215"
+  },
+  {
+    "userId": "user-0db59278b0",
+    "date": "2026-07-31",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-0db59278b0_2026-07-31_jdw_1782644261215"
+  },
+  {
+    "userId": "user-20a094nn4",
+    "date": "2026-07-16",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "MPP",
+    "jadwalId": "jdw_1782609459347",
+    "id": "user-20a094nn4_2026-07-16_jdw_1782609459347"
+  },
+  {
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-3f9db4f584_2026-06-26_jdw_1782389972800",
+    "userId": "user-3f9db4f584",
+    "date": "2026-06-26"
+  },
+  {
+    "date": "2026-07-03",
+    "userId": "user-3f9db4f584",
+    "id": "user-3f9db4f584_2026-07-03_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isActive": true,
+    "isReminderEnabled": true
+  },
+  {
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-3f9db4f584_2026-07-03_jdw_1782644261215",
+    "date": "2026-07-03",
+    "userId": "user-3f9db4f584"
+  },
+  {
+    "date": "2026-07-17",
+    "userId": "user-3f9db4f584",
+    "id": "user-3f9db4f584_2026-07-17_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true
+  },
+  {
+    "userId": "user-3f9db4f584",
+    "date": "2026-07-30",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "MPP",
+    "jadwalId": "jdw_1782609459347",
+    "id": "user-3f9db4f584_2026-07-30_jdw_1782609459347"
+  },
+  {
+    "userId": "user-3f9db4f584",
+    "date": "2026-07-31",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-3f9db4f584_2026-07-31_jdw_1782644261215"
+  },
+  {
+    "date": "2026-07-03",
+    "userId": "user-3qnod0p95",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-3qnod0p95_2026-07-03_jdw_1782644261215"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "MPP",
+    "jadwalId": "jdw_1782609459347",
+    "id": "user-3qnod0p95_2026-07-17_jdw_1782609459347",
+    "date": "2026-07-17",
+    "userId": "user-3qnod0p95"
+  },
+  {
+    "userId": "user-3qnod0p95",
+    "date": "2026-07-17",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-3qnod0p95_2026-07-17_jdw_1782644261215"
+  },
+  {
+    "id": "user-3qnod0p95_2026-07-31_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "userId": "user-3qnod0p95",
+    "date": "2026-07-31"
+  },
+  {
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-40ppzng4s_2026-07-10_jdw_1782644261215",
+    "date": "2026-07-10",
+    "userId": "user-40ppzng4s"
+  },
+  {
+    "id": "user-40ppzng4s_2026-07-24_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "userId": "user-40ppzng4s",
+    "date": "2026-07-24"
+  },
+  {
+    "userId": "user-46smgvopt",
+    "date": "2026-06-26",
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-46smgvopt_2026-06-26_jdw_1782389972800"
+  },
+  {
+    "id": "user-46smgvopt_2026-07-03_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "userId": "user-46smgvopt",
+    "date": "2026-07-03"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "MPP",
+    "jadwalId": "jdw_1782609459347",
+    "id": "user-46smgvopt_2026-07-09_jdw_1782609459347",
+    "userId": "user-46smgvopt",
+    "date": "2026-07-09"
+  },
+  {
+    "userId": "user-46smgvopt",
+    "date": "2026-07-17",
+    "id": "user-46smgvopt_2026-07-17_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true
+  },
+  {
+    "id": "user-46smgvopt_2026-07-31_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "MPP",
+    "userId": "user-46smgvopt",
+    "date": "2026-07-31"
+  },
+  {
+    "date": "2026-07-31",
+    "userId": "user-46smgvopt",
+    "id": "user-46smgvopt_2026-07-31_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true
+  },
+  {
+    "id": "user-4bvgh7fyt_2026-07-10_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "userId": "user-4bvgh7fyt",
+    "date": "2026-07-10"
+  },
+  {
+    "id": "user-4bvgh7fyt_2026-07-10_jdw_1782644261215",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "userId": "user-4bvgh7fyt",
+    "date": "2026-07-10"
+  },
+  {
+    "date": "2026-07-23",
+    "userId": "user-4bvgh7fyt",
+    "id": "user-4bvgh7fyt_2026-07-23_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true
+  },
+  {
+    "date": "2026-07-24",
+    "userId": "user-4bvgh7fyt",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-4bvgh7fyt_2026-07-24_jdw_1782644261215"
+  },
+  {
+    "userId": "user-55c5e7110b",
+    "date": "2026-06-25",
+    "id": "user-55c5e7110b_2026-06-25_jdw_1782346260725",
+    "jadwalId": "jdw_1782346260725",
+    "tipe": "Ruang Podcast",
+    "isActive": true,
+    "isReminderEnabled": true
+  },
+  {
+    "userId": "user-55c5e7110b",
+    "date": "2026-06-26",
+    "jadwalId": "jdw_1782345993194",
+    "tipe": "Ruang Podcast",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-55c5e7110b_2026-06-26_jdw_1782345993194"
+  },
+  {
+    "userId": "user-8157437c2c",
+    "date": "2026-06-25",
+    "jadwalId": "jdw_1782346260725",
+    "tipe": "Ruang Podcast",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-8157437c2c_2026-06-25_jdw_1782346260725"
+  },
+  {
+    "jadwalId": "jdw_1782345993194",
+    "tipe": "Ruang Podcast",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-8157437c2c_2026-06-26_jdw_1782345993194",
+    "userId": "user-8157437c2c",
+    "date": "2026-06-26"
+  },
+  {
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-8bje05ph2_2026-06-26_jdw_1782389972800",
+    "userId": "user-8bje05ph2",
+    "date": "2026-06-26"
+  },
+  {
+    "id": "user-8bje05ph2_2026-07-10_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "userId": "user-8bje05ph2",
+    "date": "2026-07-10"
+  },
+  {
+    "userId": "user-8bje05ph2",
+    "date": "2026-07-10",
+    "id": "user-8bje05ph2_2026-07-10_jdw_1782644261215",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-8bje05ph2_2026-07-24_jdw_1782644261215",
+    "userId": "user-8bje05ph2",
+    "date": "2026-07-24"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "Piket",
+    "jadwalId": "jdw_1782347866928",
+    "id": "user-afe6c9b6c7_2026-06-25_jdw_1782347866928",
+    "date": "2026-06-25",
+    "userId": "user-afe6c9b6c7"
+  },
+  {
+    "id": "user-afe6c9b6c7_2026-07-07_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "userId": "user-afe6c9b6c7",
+    "date": "2026-07-07"
+  },
+  {
+    "id": "user-b2hknjaqm_2026-06-26_jdw_1782389972800",
+    "jadwalId": "jdw_1782389972800",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "date": "2026-06-26",
+    "userId": "user-b2hknjaqm"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-b2hknjaqm_2026-07-02_jdw_1782609459347",
+    "date": "2026-07-02",
+    "userId": "user-b2hknjaqm"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-b2hknjaqm_2026-07-10_jdw_1782644261215",
+    "date": "2026-07-10",
+    "userId": "user-b2hknjaqm"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-b2hknjaqm_2026-07-24_jdw_1782644261215",
+    "userId": "user-b2hknjaqm",
+    "date": "2026-07-24"
+  },
+  {
+    "date": "2026-06-25",
+    "userId": "user-b33a9433fa",
+    "id": "user-b33a9433fa_2026-06-25_jdw_1782346260725",
+    "jadwalId": "jdw_1782346260725",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "Ruang Podcast"
+  },
+  {
+    "date": "2026-06-26",
+    "userId": "user-b33a9433fa",
+    "jadwalId": "jdw_1782345993194",
+    "tipe": "Ruang Podcast",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-b33a9433fa_2026-06-26_jdw_1782345993194"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-b4cwa0fla_2026-07-03_jdw_1782609459347",
+    "date": "2026-07-03",
+    "userId": "user-b4cwa0fla"
+  },
+  {
+    "userId": "user-b4cwa0fla",
+    "date": "2026-07-03",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-b4cwa0fla_2026-07-03_jdw_1782644261215"
+  },
+  {
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-b4cwa0fla_2026-07-17_jdw_1782644261215",
+    "userId": "user-b4cwa0fla",
+    "date": "2026-07-17"
+  },
+  {
+    "id": "user-b4cwa0fla_2026-07-21_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "date": "2026-07-21",
+    "userId": "user-b4cwa0fla"
+  },
+  {
+    "userId": "user-b4cwa0fla",
+    "date": "2026-07-31",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-b4cwa0fla_2026-07-31_jdw_1782644261215"
+  },
+  {
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-bu7ciqdzf_2026-07-03_jdw_1782644261215",
+    "userId": "user-bu7ciqdzf",
+    "date": "2026-07-03"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "MPP",
+    "id": "user-bu7ciqdzf_2026-07-07_jdw_1782609459347",
+    "userId": "user-bu7ciqdzf",
+    "date": "2026-07-07"
+  },
+  {
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-bu7ciqdzf_2026-07-17_jdw_1782644261215",
+    "userId": "user-bu7ciqdzf",
+    "date": "2026-07-17"
+  },
+  {
+    "userId": "user-bu7ciqdzf",
+    "date": "2026-07-28",
+    "id": "user-bu7ciqdzf_2026-07-28_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isActive": true,
+    "isReminderEnabled": true
+  },
+  {
+    "userId": "user-bu7ciqdzf",
+    "date": "2026-07-31",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-bu7ciqdzf_2026-07-31_jdw_1782644261215"
+  },
+  {
+    "id": "user-e1e03c15c1_2026-06-26_jdw_1782389972800",
+    "jadwalId": "jdw_1782389972800",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "userId": "user-e1e03c15c1",
+    "date": "2026-06-26"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-e1e03c15c1_2026-07-03_jdw_1782644261215",
+    "userId": "user-e1e03c15c1",
+    "date": "2026-07-03"
+  },
+  {
+    "date": "2026-07-17",
+    "userId": "user-e1e03c15c1",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-e1e03c15c1_2026-07-17_jdw_1782644261215"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "MPP",
+    "jadwalId": "jdw_1782609459347",
+    "id": "user-e1e03c15c1_2026-07-28_jdw_1782609459347",
+    "userId": "user-e1e03c15c1",
+    "date": "2026-07-28"
+  },
+  {
+    "userId": "user-e1e03c15c1",
+    "date": "2026-07-31",
+    "id": "user-e1e03c15c1_2026-07-31_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH"
+  },
+  {
+    "jadwalId": "jdw_1782346260725",
+    "tipe": "Ruang Podcast",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-f7f0ab4d99_2026-06-25_jdw_1782346260725",
+    "userId": "user-f7f0ab4d99",
+    "date": "2026-06-25"
+  },
+  {
+    "id": "user-f7f0ab4d99_2026-06-26_jdw_1782345993194",
+    "jadwalId": "jdw_1782345993194",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "Ruang Podcast",
+    "userId": "user-f7f0ab4d99",
+    "date": "2026-06-26"
+  },
+  {
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-iontkk9oy_2026-06-26_jdw_1782389972800",
+    "date": "2026-06-26",
+    "userId": "user-iontkk9oy"
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-iontkk9oy_2026-07-10_jdw_1782644261215",
+    "date": "2026-07-10",
+    "userId": "user-iontkk9oy"
+  },
+  {
+    "date": "2026-07-24",
+    "userId": "user-iontkk9oy",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-iontkk9oy_2026-07-24_jdw_1782609459347"
+  },
+  {
+    "userId": "user-iontkk9oy",
+    "date": "2026-07-24",
+    "id": "user-iontkk9oy_2026-07-24_jdw_1782644261215",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215"
+  },
+  {
+    "userId": "user-kcstqvbyj",
+    "date": "2026-07-03",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-kcstqvbyj_2026-07-03_jdw_1782644261215"
+  },
+  {
+    "id": "user-kcstqvbyj_2026-07-17_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "date": "2026-07-17",
+    "userId": "user-kcstqvbyj"
+  },
+  {
+    "date": "2026-07-23",
+    "userId": "user-kcstqvbyj",
+    "id": "user-kcstqvbyj_2026-07-23_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "MPP"
+  },
+  {
+    "date": "2026-07-31",
+    "userId": "user-kcstqvbyj",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-kcstqvbyj_2026-07-31_jdw_1782644261215"
+  },
+  {
+    "id": "user-ktmbctec1_2026-06-26_jdw_1782389972800",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782389972800",
+    "date": "2026-06-26",
+    "userId": "user-ktmbctec1"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-ktmbctec1_2026-07-02_jdw_1782609459347",
+    "userId": "user-ktmbctec1",
+    "date": "2026-07-02"
+  },
+  {
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-ktmbctec1_2026-07-03_jdw_1782644261215",
+    "date": "2026-07-03",
+    "userId": "user-ktmbctec1"
+  },
+  {
+    "id": "user-ktmbctec1_2026-07-17_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "date": "2026-07-17",
+    "userId": "user-ktmbctec1"
+  },
+  {
+    "userId": "user-ktmbctec1",
+    "date": "2026-07-31",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-ktmbctec1_2026-07-31_jdw_1782644261215"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-o3sc1tswt_2026-07-24_jdw_1782609459347",
+    "date": "2026-07-24",
+    "userId": "user-o3sc1tswt"
+  },
+  {
+    "date": "2026-07-17",
+    "userId": "user-qlqjzz3ul",
+    "id": "user-qlqjzz3ul_2026-07-17_jdw_1782609459347",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "MPP",
+    "jadwalId": "jdw_1782609459347"
+  },
+  {
+    "userId": "user-qvj3h1smk",
+    "date": "2026-07-31",
+    "id": "user-qvj3h1smk_2026-07-31_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true
+  },
+  {
+    "id": "user-sdvvdkzap_2026-06-26_jdw_1782389972800",
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "date": "2026-06-26",
+    "userId": "user-sdvvdkzap"
+  },
+  {
+    "id": "user-sdvvdkzap_2026-07-03_jdw_1782644261215",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "userId": "user-sdvvdkzap",
+    "date": "2026-07-03"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-sdvvdkzap_2026-07-09_jdw_1782609459347",
+    "userId": "user-sdvvdkzap",
+    "date": "2026-07-09"
+  },
+  {
+    "userId": "user-sdvvdkzap",
+    "date": "2026-07-17",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-sdvvdkzap_2026-07-17_jdw_1782644261215"
+  },
+  {
+    "userId": "user-sdvvdkzap",
+    "date": "2026-07-31",
+    "id": "user-sdvvdkzap_2026-07-31_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH"
+  },
+  {
+    "date": "2026-06-26",
+    "userId": "user-swbm6bq0e",
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-swbm6bq0e_2026-06-26_jdw_1782389972800"
+  },
+  {
+    "date": "2026-07-10",
+    "userId": "user-swbm6bq0e",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-swbm6bq0e_2026-07-10_jdw_1782644261215"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "id": "user-swbm6bq0e_2026-07-16_jdw_1782609459347",
+    "date": "2026-07-16",
+    "userId": "user-swbm6bq0e"
+  },
+  {
+    "id": "user-swbm6bq0e_2026-07-24_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "date": "2026-07-24",
+    "userId": "user-swbm6bq0e"
+  },
+  {
+    "id": "user-zbp43iyqp_2026-07-03_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "userId": "user-zbp43iyqp",
+    "date": "2026-07-03"
+  },
+  {
+    "date": "2026-07-17",
+    "userId": "user-zbp43iyqp",
+    "id": "user-zbp43iyqp_2026-07-17_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true
+  },
+  {
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH",
+    "id": "user-zbp43iyqp_2026-07-31_jdw_1782644261215",
+    "date": "2026-07-31",
+    "userId": "user-zbp43iyqp"
+  },
+  {
+    "id": "user-zmt3gcxuv_2026-06-25_jdw_1782347866928",
+    "jadwalId": "jdw_1782347866928",
+    "tipe": "Piket",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "date": "2026-06-25",
+    "userId": "user-zmt3gcxuv"
+  },
+  {
+    "date": "2026-06-26",
+    "userId": "user-zmt3gcxuv",
+    "id": "user-zmt3gcxuv_2026-06-26_jdw_1782389972800",
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isReminderEnabled": true,
+    "isActive": true
+  },
+  {
+    "userId": "user-zmt3gcxuv",
+    "date": "2026-07-10",
+    "id": "user-zmt3gcxuv_2026-07-10_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH"
+  },
+  {
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-zmt3gcxuv_2026-07-21_jdw_1782609459347",
+    "userId": "user-zmt3gcxuv",
+    "date": "2026-07-21"
+  },
+  {
+    "date": "2026-07-24",
+    "userId": "user-zmt3gcxuv",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-zmt3gcxuv_2026-07-24_jdw_1782644261215"
+  },
+  {
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-zqc0247q4_2026-06-26_jdw_1782389972800",
+    "userId": "user-zqc0247q4",
+    "date": "2026-06-26"
+  },
+  {
+    "date": "2026-07-10",
+    "userId": "user-zqc0247q4",
+    "id": "user-zqc0247q4_2026-07-10_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "tipe": "WFH"
+  },
+  {
+    "userId": "user-zqc0247q4",
+    "date": "2026-07-24",
+    "id": "user-zqc0247q4_2026-07-24_jdw_1782644261215",
+    "jadwalId": "jdw_1782644261215",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true
+  },
+  {
+    "id": "user-zqc0247q4_2026-07-30_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "date": "2026-07-30",
+    "userId": "user-zqc0247q4"
+  },
+  {
+    "userId": "user-zz8ppgihj",
+    "date": "2026-06-26",
+    "jadwalId": "jdw_1782389972800",
+    "tipe": "WFH",
+    "isActive": true,
+    "isReminderEnabled": true,
+    "id": "user-zz8ppgihj_2026-06-26_jdw_1782389972800"
+  },
+  {
+    "userId": "user-zz8ppgihj",
+    "date": "2026-07-10",
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-zz8ppgihj_2026-07-10_jdw_1782644261215"
+  },
+  {
+    "date": "2026-07-14",
+    "userId": "user-zz8ppgihj",
+    "id": "user-zz8ppgihj_2026-07-14_jdw_1782609459347",
+    "jadwalId": "jdw_1782609459347",
+    "tipe": "MPP",
+    "isReminderEnabled": true,
+    "isActive": true
+  },
+  {
+    "isReminderEnabled": true,
+    "isActive": true,
+    "tipe": "WFH",
+    "jadwalId": "jdw_1782644261215",
+    "id": "user-zz8ppgihj_2026-07-24_jdw_1782644261215",
+    "userId": "user-zz8ppgihj",
+    "date": "2026-07-24"
+  }
+]

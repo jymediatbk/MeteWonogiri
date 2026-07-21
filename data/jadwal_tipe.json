@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Libur",
+    "warnaText": "text-slate-700",
+    "nama": "Libur",
+    "warnaBg": "bg-slate-200"
+  },
+  {
+    "warnaBg": "bg-blue-500",
+    "id": "MPP",
+    "nama": "MPP",
+    "warnaText": "text-white"
+  },
+  {
+    "warnaBg": "bg-red-500",
+    "id": "Piket",
+    "warnaText": "text-white",
+    "nama": "Piket"
+  },
+  {
+    "warnaBg": "bg-pink-500",
+    "id": "Ruang Podcast",
+    "warnaText": "text-white",
+    "nama": "Ruang Podcast"
+  },
+  {
+    "warnaBg": "bg-indigo-500",
+    "id": "Tugas Khusus",
+    "nama": "Tugas Khusus",
+    "warnaText": "text-white"
+  },
+  {
+    "id": "WFH",
+    "nama": "WFH",
+    "warnaText": "text-amber-950",
+    "warnaBg": "bg-amber-400"
+  },
+  {
+    "warnaBg": "bg-teal-500",
+    "id": "WFO",
+    "nama": "WFO",
+    "warnaText": "text-white"
+  }
+]

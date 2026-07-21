@@ -1,0 +1,411 @@
+[
+  {
+    "status": "selesai",
+    "id": "js_shift_1782521152426",
+    "shiftType": 12,
+    "endTime": "2026-06-27T01:28:13.935Z",
+    "userId": "user-afe6c9b6c7",
+    "startTime": "2026-06-27T00:45:52.426Z"
+  },
+  {
+    "shiftType": 12,
+    "endTime": "2026-06-27T05:29:14.661Z",
+    "startTime": "2026-06-27T01:33:03.930Z",
+    "userId": "user-20a094nn4",
+    "status": "selesai",
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1782523693935"
+  },
+  {
+    "id": "js_shift_1782538154661",
+    "delegatedBy": "user-20a094nn4",
+    "status": "selesai",
+    "userId": "user-20a094nn4",
+    "startTime": "2026-06-27T05:29:25.382Z",
+    "shiftType": 12,
+    "endTime": "2026-06-28T01:10:23.630Z"
+  },
+  {
+    "status": "selesai",
+    "id": "js_shift_1782609023630",
+    "delegatedBy": "user-20a094nn4",
+    "shiftType": 12,
+    "endTime": "2026-06-29T00:52:49.111Z",
+    "userId": "user-qlqjzz3ul",
+    "startTime": "2026-06-28T01:44:28.265Z"
+  },
+  {
+    "status": "selesai",
+    "delegatedBy": "user-qlqjzz3ul",
+    "id": "js_shift_1782694369111",
+    "shiftType": 12,
+    "endTime": "2026-06-29T12:27:55.030Z",
+    "startTime": "2026-06-29T00:55:39.254Z",
+    "userId": "user-afe6c9b6c7"
+  },
+  {
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1782736075030",
+    "status": "selesai",
+    "startTime": "2026-06-29T12:29:04.035Z",
+    "userId": "user-afe6c9b6c7",
+    "shiftType": 12,
+    "endTime": "2026-06-29T12:30:52.154Z"
+  },
+  {
+    "status": "selesai",
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1782736252154",
+    "endTime": "2026-06-30T00:30:20.547Z",
+    "shiftType": 12,
+    "startTime": "2026-06-29T12:31:22.233Z",
+    "userId": "user-qlqjzz3ul"
+  },
+  {
+    "endTime": "2026-06-30T12:30:00.104Z",
+    "shiftType": 12,
+    "userId": "user-afe6c9b6c7",
+    "startTime": "2026-06-30T00:31:29.362Z",
+    "status": "selesai",
+    "id": "js_shift_1782779420547",
+    "delegatedBy": "user-qlqjzz3ul"
+  },
+  {
+    "shiftType": 12,
+    "endTime": "2026-07-01T00:42:36.542Z",
+    "userId": "user-qlqjzz3ul",
+    "startTime": "2026-06-30T12:30:16.281Z",
+    "status": "selesai",
+    "id": "js_shift_1782822600104",
+    "delegatedBy": "user-afe6c9b6c7"
+  },
+  {
+    "id": "js_shift_1782866556542",
+    "delegatedBy": "user-qlqjzz3ul",
+    "status": "selesai",
+    "userId": "user-20a094nn4",
+    "startTime": "2026-07-01T00:44:59.621Z",
+    "shiftType": 12,
+    "endTime": "2026-07-01T12:23:33.228Z"
+  },
+  {
+    "startTime": "2026-07-01T12:24:41.990Z",
+    "userId": "user-afe6c9b6c7",
+    "shiftType": 12,
+    "endTime": "2026-07-02T00:32:53.489Z",
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1782908613228",
+    "status": "selesai"
+  },
+  {
+    "status": "selesai",
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1782995147017",
+    "endTime": "2026-07-03T00:36:38.045Z",
+    "shiftType": 12,
+    "startTime": "2026-07-02T12:27:27.640Z",
+    "userId": "user-afe6c9b6c7"
+  },
+  {
+    "endTime": "2026-07-03T00:58:19.212Z",
+    "shiftType": 12,
+    "userId": "user-20a094nn4",
+    "startTime": "2026-07-03T00:56:15.830Z",
+    "status": "selesai",
+    "id": "js_shift_1783038998045",
+    "delegatedBy": "user-afe6c9b6c7"
+  },
+  {
+    "endTime": "2026-07-04T03:38:28.786Z",
+    "shiftType": 12,
+    "userId": "user-20a094nn4",
+    "startTime": "2026-07-03T00:58:29.945Z",
+    "status": "selesai",
+    "id": "js_shift_1783040299212",
+    "delegatedBy": "user-20a094nn4"
+  },
+  {
+    "id": "js_shift_1783136308786",
+    "delegatedBy": "user-20a094nn4",
+    "status": "selesai",
+    "userId": "user-qlqjzz3ul",
+    "startTime": "2026-07-04T03:40:23.767Z",
+    "shiftType": 12,
+    "endTime": "2026-07-05T00:31:22.797Z"
+  },
+  {
+    "shiftType": 12,
+    "endTime": "2026-07-05T12:29:20.540Z",
+    "startTime": "2026-07-05T00:31:29.420Z",
+    "userId": "user-afe6c9b6c7",
+    "status": "selesai",
+    "delegatedBy": "user-qlqjzz3ul",
+    "id": "js_shift_1783211482798"
+  },
+  {
+    "startTime": "2026-07-05T12:31:40.662Z",
+    "userId": "user-qlqjzz3ul",
+    "endTime": "2026-07-06T02:40:19.913Z",
+    "shiftType": 12,
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1783254560540",
+    "status": "selesai"
+  },
+  {
+    "shiftType": 12,
+    "endTime": "2026-07-06T12:30:26.881Z",
+    "startTime": "2026-07-06T02:40:19.912Z",
+    "userId": "user-afe6c9b6c7",
+    "status": "selesai",
+    "delegatedBy": "user-qlqjzz3ul",
+    "id": "js_shift_1783299015748"
+  },
+  {
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1783341026881",
+    "status": "selesai",
+    "startTime": "2026-07-06T12:39:50.567Z",
+    "userId": "user-qlqjzz3ul",
+    "shiftType": 12,
+    "endTime": "2026-07-07T00:30:19.313Z"
+  },
+  {
+    "userId": "user-20a094nn4",
+    "startTime": "2026-07-07T00:32:53.889Z",
+    "shiftType": 12,
+    "endTime": "2026-07-07T00:34:33.285Z",
+    "id": "js_shift_1783384219313",
+    "delegatedBy": "user-qlqjzz3ul",
+    "status": "selesai"
+  },
+  {
+    "delegatedBy": "user-qlqjzz3ul",
+    "id": "js_shift_1783384220807",
+    "status": "selesai",
+    "startTime": "2026-07-07T00:35:02.791Z",
+    "userId": "user-20a094nn4",
+    "shiftType": 12,
+    "endTime": "2026-07-07T12:29:32.429Z"
+  },
+  {
+    "id": "js_shift_1783384463999",
+    "delegatedBy": "user-20a094nn4",
+    "status": "selesai",
+    "userId": "user-20a094nn4",
+    "startTime": "2026-07-07T12:29:40.275Z",
+    "shiftType": 12,
+    "endTime": "2026-07-07T12:33:30.758Z"
+  },
+  {
+    "startTime": "2026-07-08T02:00:30.631Z",
+    "userId": "user-20a094nn4",
+    "shiftType": 12,
+    "endTime": "2026-07-08T02:02:19.648Z",
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783384465709",
+    "status": "selesai"
+  },
+  {
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783384467567",
+    "status": "selesai",
+    "startTime": "2026-07-08T02:02:23.644Z",
+    "userId": "user-20a094nn4",
+    "endTime": "2026-07-08T13:58:19.031Z",
+    "shiftType": 12
+  },
+  {
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783384469483",
+    "status": "selesai",
+    "startTime": "2026-07-09T01:00:14.981Z",
+    "userId": "user-20a094nn4",
+    "endTime": "2026-07-09T01:01:38.977Z",
+    "shiftType": 12
+  },
+  {
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783384471350",
+    "status": "selesai",
+    "startTime": "2026-07-09T05:45:21.623Z",
+    "userId": "user-20a094nn4",
+    "shiftType": 12,
+    "endTime": "2026-07-10T00:33:23.081Z"
+  },
+  {
+    "status": "selesai",
+    "id": "js_shift_1783384473285",
+    "delegatedBy": "user-20a094nn4",
+    "endTime": "2026-07-13T12:26:23.136Z",
+    "shiftType": 12,
+    "userId": "user-20a094nn4",
+    "startTime": "2026-07-13T12:26:15.579Z"
+  },
+  {
+    "id": "js_shift_1783427372429",
+    "delegatedBy": "user-20a094nn4",
+    "status": "selesai",
+    "userId": "user-afe6c9b6c7",
+    "startTime": "2026-07-07T12:33:30.757Z",
+    "endTime": "2026-07-08T00:35:12.185Z",
+    "shiftType": 12
+  },
+  {
+    "status": "selesai",
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1783470912185",
+    "shiftType": 12,
+    "endTime": "2026-07-13T12:29:51.059Z",
+    "startTime": "2026-07-13T12:26:23.133Z",
+    "userId": "user-20a094nn4"
+  },
+  {
+    "status": "selesai",
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783476139648",
+    "shiftType": 12,
+    "endTime": "2026-07-13T12:30:42.169Z",
+    "startTime": "2026-07-13T12:26:30.443Z",
+    "userId": "user-20a094nn4"
+  },
+  {
+    "startTime": "2026-07-08T13:59:28.777Z",
+    "userId": "user-afe6c9b6c7",
+    "shiftType": 12,
+    "endTime": "2026-07-09T00:36:29.831Z",
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783519099032",
+    "status": "selesai"
+  },
+  {
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1783557389831",
+    "status": "selesai",
+    "startTime": "2026-07-14T00:36:09.846Z",
+    "userId": "user-20a094nn4",
+    "shiftType": 12,
+    "endTime": "2026-07-14T00:39:09.474Z"
+  },
+  {
+    "endTime": "2026-07-14T12:25:26.319Z",
+    "shiftType": 12,
+    "startTime": "2026-07-14T12:24:07.946Z",
+    "userId": "user-20a094nn4",
+    "status": "selesai",
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783558898977"
+  },
+  {
+    "startTime": "2026-07-10T00:37:05.181Z",
+    "userId": "user-qlqjzz3ul",
+    "shiftType": 12,
+    "endTime": "2026-07-11T02:14:44.813Z",
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783643603081",
+    "status": "selesai"
+  },
+  {
+    "shiftType": 24,
+    "endTime": "2026-07-11T12:31:07.950Z",
+    "startTime": "2026-07-11T02:15:19.220Z",
+    "userId": "user-afe6c9b6c7",
+    "status": "selesai",
+    "delegatedBy": "user-qlqjzz3ul",
+    "id": "js_shift_1783736084813"
+  },
+  {
+    "userId": "user-qlqjzz3ul",
+    "startTime": "2026-07-11T12:32:32.551Z",
+    "shiftType": 12,
+    "endTime": "2026-07-12T00:28:03.942Z",
+    "id": "js_shift_1783773067951",
+    "delegatedBy": "user-afe6c9b6c7",
+    "status": "selesai"
+  },
+  {
+    "userId": "user-afe6c9b6c7",
+    "startTime": "2026-07-12T01:07:30.629Z",
+    "endTime": "2026-07-12T12:39:43.837Z",
+    "shiftType": 12,
+    "id": "js_shift_1783816083942",
+    "delegatedBy": "user-qlqjzz3ul",
+    "status": "selesai"
+  },
+  {
+    "shiftType": 12,
+    "endTime": "2026-07-13T00:31:01.671Z",
+    "startTime": "2026-07-12T12:53:21.927Z",
+    "userId": "user-qlqjzz3ul",
+    "status": "selesai",
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1783859983837"
+  },
+  {
+    "shiftType": 12,
+    "endTime": "2026-07-15T00:40:38.958Z",
+    "userId": "user-20a094nn4",
+    "startTime": "2026-07-15T00:36:39.405Z",
+    "status": "selesai",
+    "id": "js_shift_1783902661671",
+    "delegatedBy": "user-qlqjzz3ul"
+  },
+  {
+    "id": "js_shift_1783945791059",
+    "delegatedBy": "user-20a094nn4",
+    "status": "selesai",
+    "userId": "user-afe6c9b6c7",
+    "startTime": "2026-07-13T12:30:42.167Z",
+    "endTime": "2026-07-14T00:30:37.214Z",
+    "shiftType": 12
+  },
+  {
+    "status": "selesai",
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1783989037215",
+    "shiftType": 12,
+    "endTime": "2026-07-16T00:36:14.700Z",
+    "startTime": "2026-07-16T00:33:19.388Z",
+    "userId": "user-20a094nn4"
+  },
+  {
+    "startTime": "2026-07-14T00:39:09.474Z",
+    "userId": "user-20a094nn4",
+    "shiftType": 12,
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1783989549474",
+    "status": "menunggu_konfirmasi"
+  },
+  {
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1784031926319",
+    "status": "selesai",
+    "startTime": "2026-07-14T12:31:57.817Z",
+    "userId": "user-afe6c9b6c7",
+    "shiftType": 12,
+    "endTime": "2026-07-15T00:30:30.192Z"
+  },
+  {
+    "shiftType": 12,
+    "startTime": "2026-07-15T00:30:30.192Z",
+    "userId": "user-20a094nn4",
+    "status": "menunggu_konfirmasi",
+    "delegatedBy": "user-afe6c9b6c7",
+    "id": "js_shift_1784075430192"
+  },
+  {
+    "startTime": "2026-07-15T00:40:38.958Z",
+    "userId": "user-20a094nn4",
+    "shiftType": 12,
+    "delegatedBy": "user-20a094nn4",
+    "id": "js_shift_1784076038958",
+    "status": "menunggu_konfirmasi"
+  },
+  {
+    "status": "aktif",
+    "id": "js_shift_1784162174700",
+    "delegatedBy": "user-20a094nn4",
+    "shiftType": 12,
+    "userId": "user-qlqjzz3ul",
+    "startTime": "2026-07-16T00:37:05.262Z"
+  }
+]

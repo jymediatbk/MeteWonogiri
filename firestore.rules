@@ -1,0 +1,133 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Catch-all default rule
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Users and Profiles
+    match /users/{userId} {
+      allow read, write: if true;
+    }
+
+    // Daily Reports
+    match /reports/{reportId} {
+      allow read, write: if true;
+    }
+
+    // Sync log trace entries
+    match /logs/{logId} {
+      allow read, write: if true;
+    }
+
+    // Logo management
+    match /logo/{logoId} {
+      allow read, write: if true;
+    }
+    match /logo_gallery/{logoId} {
+      allow read, write: if true;
+    }
+    match /logo_schedule/{logoId} {
+      allow read, write: if true;
+    }
+    match /active_logo/{logoId} {
+      allow read, write: if true;
+    }
+
+    // Employee administration documents
+    match /kepegawaian/{docId} {
+      allow read, write: if true;
+    }
+
+    // Live chat and deleted files
+    match /chats/{chatId} {
+      allow read, write: if true;
+    }
+    match /messages/{messageId} {
+      allow read, write: if true;
+    }
+    match /chats_deleted/{chatId} {
+      allow read, write: if true;
+    }
+
+    // Config settings for Superadmin
+    match /superadmin/{configId} {
+      allow read, write: if true;
+    }
+
+    // Gallery Support (Compatibility)
+    match /gallery/{galleryId} {
+      allow read, write: if true;
+    }
+
+    match /photo_albums/{albumId} {
+      allow read, write: if true;
+    }
+
+    match /gallery_photos/{photoId} {
+      allow read, write: if true;
+    }
+
+    // Arsip Manager
+    match /arsip/{arsipId} {
+      allow read, write: if true;
+    }
+    match /kategori_arsip/{kcategoryId} {
+      allow read, write: if true;
+    }
+    match /arsip_links/{linkId} {
+      allow read, write: if true;
+    }
+
+    // Jagat Saksana Shifts
+    match /jagat_saksana_shifts/{shiftId} {
+      allow read, write: if true;
+    }
+
+    // Jadwal Tugas
+    match /jadwal_assignments/{assignmentId} {
+      allow read, write: if true;
+    }
+    match /jadwal_documents/{docId} {
+      allow read, write: if true;
+    }
+    match /surat_tugas_documents/{docId} {
+      allow read, write: if true;
+    }
+    match /tugas_khusus_laporan/{laporanId} {
+      allow read, write: if true;
+    }
+    match /history_kompetensi/{recordId} {
+      allow read, write: if true;
+    }
+    match /jadwal_reminder/{reminderId} {
+      allow read, write: if true;
+    }
+    match /jadwal_tipe/{tipeId} {
+      allow read, write: if true;
+    }
+
+    // Documents
+    match /dokumenLaporan/{docId} {
+      allow read, write: if true;
+    }
+
+    // Integrations
+    match /presensi_records/{recordId} {
+      allow read, write: if true;
+    }
+    match /wa_groups/{groupId} {
+      allow read, write: if true;
+    }
+    match /wa_schedules/{scheduleId} {
+      allow read, write: if true;
+    }
+    match /whatsapp_config/{configId} {
+      allow read, write: if true;
+    }
+    match /deleted_ids/{docId} {
+      allow read, write: if true;
+    }
+  }
+}

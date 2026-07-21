@@ -1,0 +1,79 @@
+[
+  {
+    "albumId": "alb_1782469305840",
+    "fileUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-26%2F22d06655_c3c2_4985_bfee_e5ad202de9c0_1782469389442.jpeg?alt=media&token=f17d0b64-1fc7-4072-bbe5-7fc71cd3307c",
+    "uploadedAt": "2026-06-26T10:23:17.340Z",
+    "id": "photo_1782469397340_0",
+    "thumbnailUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-26%2F22d06655_c3c2_4985_bfee_e5ad202de9c0_thumb_1782469389443.webp?alt=media&token=0ff670e9-87c0-4fef-a762-3423ddef4960",
+    "targetRole": "pegawai",
+    "userId": "user-3qnod0p95",
+    "description": "",
+    "title": "22d06655-c3c2-4985-bfee-e5ad202de9c0.jpeg"
+  },
+  {
+    "albumId": "alb_1782315414069",
+    "fileUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Finniin_1782592370311.png?alt=media&token=a5c040d3-b0f7-4456-a1ba-f922623faee3",
+    "uploadedAt": "2026-06-27T20:33:00.843Z",
+    "id": "photo_1782592380843_0",
+    "thumbnailUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Finniin_thumb_1782592370311.webp?alt=media&token=0dde3fc8-43be-4fb4-9651-c0e9aaf0237c",
+    "targetRole": "pegawai",
+    "description": "",
+    "userId": "user-zmt3gcxuv",
+    "title": "INNIIN.png"
+  },
+  {
+    "title": "logoPNG.png",
+    "description": "",
+    "userId": "user-zmt3gcxuv",
+    "id": "photo_1782593102973_0",
+    "thumbnailUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Flogopng_thumb_1782593095319.webp?alt=media&token=1e0569af-3745-4e8b-a2f0-2c174d9fdaf2",
+    "targetRole": "pegawai",
+    "albumId": "alb_1782315414069",
+    "fileUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Flogopng_1782593095318.png?alt=media&token=5c43781c-b3f2-4cae-a1b3-58ca3abfc14b",
+    "uploadedAt": "2026-06-27T20:45:02.973Z"
+  },
+  {
+    "targetRole": "pegawai",
+    "id": "photo_1782593429430_0",
+    "thumbnailUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Fgemini_generated_image_1ukw3r1ukw3r1ukw_thumb_1782593415850.webp?alt=media&token=e35ba88e-263b-4c85-9c15-5ef83e72057a",
+    "uploadedAt": "2026-06-27T20:50:29.430Z",
+    "albumId": "alb_1782593359084",
+    "fileUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Fgemini_generated_image_1ukw3r1ukw3r1ukw_1782593415848.png?alt=media&token=80ee0fee-b86d-49aa-a856-9b7183eb45f4",
+    "title": "Gemini_Generated_Image_1ukw3r1ukw3r1ukw.png",
+    "userId": "user-zmt3gcxuv",
+    "description": ""
+  },
+  {
+    "targetRole": "pegawai",
+    "id": "photo_1782593442162_1",
+    "thumbnailUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Fimg_6055_thumb_1782593431437.webp?alt=media&token=a9aa951b-8b8b-43b7-b5f0-785b776fd696",
+    "uploadedAt": "2026-06-27T20:50:42.162Z",
+    "albumId": "alb_1782593359084",
+    "fileUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Fimg_6055_1782593431437.JPG?alt=media&token=62b86e15-bfa8-42a6-8467-4e47c34d30ea",
+    "title": "IMG_6055.JPG",
+    "userId": "user-zmt3gcxuv",
+    "description": ""
+  },
+  {
+    "uploadedAt": "2026-06-27T20:50:52.669Z",
+    "albumId": "alb_1782593359084",
+    "fileUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Fimg_20251126_093333_1782593442498.jpg?alt=media&token=b586be2e-9e92-4c00-a641-141e6ae031a0",
+    "targetRole": "pegawai",
+    "id": "photo_1782593452669_2",
+    "thumbnailUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-28%2Fimg_20251126_093333_thumb_1782593442499.webp?alt=media&token=be6a99a1-6719-4ba3-a55f-c9d8d4e706fc",
+    "description": "",
+    "userId": "user-zmt3gcxuv",
+    "title": "IMG_20251126_093333.jpg"
+  },
+  {
+    "title": "WhatsApp Image 2026-06-30 at 15.30.08.jpeg",
+    "userId": "user-3qnod0p95",
+    "description": "",
+    "id": "photo_1782809411507_0",
+    "thumbnailUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-30%2Fwhatsapp_image_2026_06_30_at_15_thumb_1782809407539.webp?alt=media&token=9d5a63a9-9248-4e89-b844-6e5d2af0f64a",
+    "targetRole": "pegawai",
+    "albumId": "alb_1782809391228",
+    "fileUrl": "https://firebasestorage.googleapis.com/v0/b/project-014e50b7-b5c6-4e4b-a44.firebasestorage.app/o/Umum%2FUmum_GCS%2FGambar%2F2026-06-30%2Fwhatsapp_image_2026_06_30_at_15_30_08_1782809407534.jpeg?alt=media&token=08887966-be8c-4b9d-a3ed-aee88a0cf203",
+    "uploadedAt": "2026-06-30T08:50:11.507Z"
+  }
+]

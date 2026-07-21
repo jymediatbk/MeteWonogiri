@@ -1,0 +1,325 @@
+{
+  "enabledCreds": false,
+  "enabledReset": false,
+  "gatewayUrl": "https://api.fonnte.com/send",
+  "gatewayToken": "3cjEBwhXHBp4cFvCVGUa",
+  "sessionStatus": "connected",
+  "sessionNumber": "08123456789",
+  "historyLogs": [
+    {
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:30:31.227Z",
+      "recipient": "6287892717630",
+      "id": "wa-log-94494741",
+      "content": "Halo MUHAMMAD ILHAM PURWANTO MAGANG,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo indywda'ahnia,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "id": "wa-log-e365a78f",
+      "recipient": "6281392324775",
+      "timestamp": "2026-06-18T01:30:29.329Z",
+      "status": "Success (Real Fonnte Gateway)"
+    },
+    {
+      "content": "Halo Melvia Aura Nur Hermitha,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "recipient": "6288801957266",
+      "id": "wa-log-39ce3607",
+      "timestamp": "2026-06-18T01:30:28.228Z",
+      "status": "Success (Real Fonnte Gateway)"
+    },
+    {
+      "timestamp": "2026-06-18T01:30:26.229Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "id": "wa-log-c16dac38",
+      "recipient": "62882008772024",
+      "content": "Halo Khalila Chairunisa Azzahra,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "id": "wa-log-f09f02d8",
+      "recipient": "6285870327090",
+      "timestamp": "2026-06-18T01:30:24.228Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "content": "Halo Krisda Deska Tiana,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "recipient": "6282325276258",
+      "id": "wa-log-1a93f014",
+      "timestamp": "2026-06-18T01:30:23.127Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "content": "Halo Findyta Erin,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "timestamp": "2026-06-18T01:30:20.227Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "id": "wa-log-14f01907",
+      "recipient": "6285877918315",
+      "content": "Halo Fanny Nurul Dzihni,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "recipient": "6285641046783",
+      "id": "wa-log-63153f84",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:30:18.579Z",
+      "content": "Halo hendien,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo Juniana Ayu Astuti,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:30:12.335Z",
+      "recipient": "62882005437302",
+      "id": "wa-log-5718e4eb"
+    },
+    {
+      "content": "Halo Afiefah Alfiana, S.H,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:21:02.527Z",
+      "id": "wa-log-13e04491",
+      "recipient": "6285726990146"
+    },
+    {
+      "id": "wa-log-c1830728",
+      "recipient": "6285647084630",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:21:00.428Z",
+      "content": "Halo ARIE WIDHIASTUTI, S.Sos,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:59.027Z",
+      "id": "wa-log-d80e0d18",
+      "recipient": "62895380131207",
+      "content": "Halo Febriana Anggit Sasmita, S.H.,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:57.378Z",
+      "id": "wa-log-de8b7d2c",
+      "recipient": "6287812821854",
+      "content": "Halo JUPRI DWI HANANTYO,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "recipient": "6282220308687",
+      "id": "wa-log-aa215185",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:55.726Z",
+      "content": "Halo Pascal Jati Kusuma, S.IP.,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo Riandaru Bimo Ariotejo,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "id": "wa-log-2acc8571",
+      "recipient": "6281329607773",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:54.051Z"
+    },
+    {
+      "content": "Halo Raditya surya mahendra,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "id": "wa-log-80238ac5",
+      "recipient": "6281289031984",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:52.527Z"
+    },
+    {
+      "recipient": "6285779042404",
+      "id": "wa-log-1823cf4e",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:50.626Z",
+      "content": "Halo Fajar Setiawan A.Md.Kom,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "recipient": "6287734870911",
+      "id": "wa-log-6392b119",
+      "timestamp": "2026-06-18T01:20:48.826Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "content": "Halo AGUNG WIDAYAT,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "recipient": "6282328851441",
+      "id": "wa-log-cd8af633",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:46.732Z",
+      "content": "Halo Bangun Triyadi ,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo Ajun Listiantoko,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:45.649Z",
+      "recipient": "6285726598592",
+      "id": "wa-log-8e340809"
+    },
+    {
+      "content": "Halo FAQIH HUSNI FIRDAUS, S. E. ,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:44.328Z",
+      "id": "wa-log-9b770eb8",
+      "recipient": "6281272808150"
+    },
+    {
+      "content": "Halo Dyah Nugrahaning Tisnamahanani,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "timestamp": "2026-06-18T01:20:42.827Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "recipient": "6285200341381",
+      "id": "wa-log-1165ea0c"
+    },
+    {
+      "recipient": "6285729921728",
+      "id": "wa-log-72e35d13",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:41.229Z",
+      "content": "Halo Tri Sujarwati, S.Pd,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "recipient": "628988242522",
+      "id": "wa-log-93153918",
+      "timestamp": "2026-06-18T01:20:39.810Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "content": "Halo Alfi Nirmalasari, S.I.P,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo Rifa Alvanny Nurdin, S.H,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "id": "wa-log-5b04c111",
+      "recipient": "6282225882041",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:37.826Z"
+    },
+    {
+      "id": "wa-log-f9cbf885",
+      "recipient": "6281567603401",
+      "timestamp": "2026-06-18T01:20:33.126Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "content": "Halo Nabilah Khoirunnisa, S.H.,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo ARYA YUDHA SANDRI,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "id": "wa-log-94e56cd8",
+      "recipient": "82223124848",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:31.774Z"
+    },
+    {
+      "content": "Halo Ennisa Dyah Yanulin, SH,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:27.726Z",
+      "id": "wa-log-6fbbd868",
+      "recipient": "6281514121017"
+    },
+    {
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:22.448Z",
+      "recipient": "81391262302",
+      "id": "wa-log-a77b3d1a",
+      "content": "Halo Hariyanto,SE,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo Anik Sulistyoningsih, S.K.M,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "timestamp": "2026-06-18T01:20:21.282Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "id": "wa-log-aabd24ce",
+      "recipient": "6282136347157"
+    },
+    {
+      "content": "Halo Paimo,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "id": "wa-log-f9f47bd1",
+      "recipient": "6281393352069",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:15.626Z"
+    },
+    {
+      "timestamp": "2026-06-18T01:20:14.302Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "id": "wa-log-20efcbb4",
+      "recipient": "6285225713128",
+      "content": "Halo Cicik Fajar Riesti,S.E.,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:12.650Z",
+      "id": "wa-log-1407f139",
+      "recipient": "6285701120209",
+      "content": "Halo ISSE ULUR SUBEKTI, S.E,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "timestamp": "2026-06-18T01:20:10.794Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "recipient": "6281316922779",
+      "id": "wa-log-75d2b993",
+      "content": "Halo TRI KUMORO SEKTI, S.Si., M.M,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:20:07.285Z",
+      "recipient": "6285229597290",
+      "id": "wa-log-740e95b9",
+      "content": "Halo Hartanto,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo MUHAMMAD ILHAM PURWANTO MAGANG,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "timestamp": "2026-06-18T01:16:05.327Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "id": "wa-log-632f44b0",
+      "recipient": "6287892717630"
+    },
+    {
+      "content": "Halo indywda'ahnia,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "id": "wa-log-71a1bb18",
+      "recipient": "6281392324775",
+      "timestamp": "2026-06-18T01:16:03.626Z",
+      "status": "Success (Real Fonnte Gateway)"
+    },
+    {
+      "recipient": "6288801957266",
+      "id": "wa-log-f4265fda",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:16:01.627Z",
+      "content": "Halo Melvia Aura Nur Hermitha,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "recipient": "62882008772024",
+      "id": "wa-log-ce75ebb8",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:15:56.926Z",
+      "content": "Halo Khalila Chairunisa Azzahra,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "content": "Halo Krisda Deska Tiana,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+      "id": "wa-log-b751928a",
+      "recipient": "6285870327090",
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:15:40.586Z"
+    },
+    {
+      "recipient": "6282325276258",
+      "id": "wa-log-01e813cb",
+      "timestamp": "2026-06-18T01:15:37.726Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "content": "Halo Findyta Erin,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "timestamp": "2026-06-18T01:15:34.326Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "recipient": "6285877918315",
+      "id": "wa-log-2008e9ac",
+      "content": "Halo Fanny Nurul Dzihni,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:15:31.227Z",
+      "recipient": "6285641046783",
+      "id": "wa-log-bc25f737",
+      "content": "Halo hendien,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "status": "Success (Real Fonnte Gateway)",
+      "timestamp": "2026-06-18T01:15:14.527Z",
+      "recipient": "62882005437302",
+      "id": "wa-log-76e89180",
+      "content": "Halo Juniana Ayu Astuti,\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+    },
+    {
+      "timestamp": "2026-06-17T03:00:11.341Z",
+      "status": "Success (Real Fonnte Gateway)",
+      "id": "wa-log-1a04af62",
+      "recipient": "6287812821854",
+      "content": "Halo JUPRI DWI HANANTYO, ini pengingat dari KPU Wonogiri bahwa Anda memiliki jadwal *Piket* besok tanggal 18 Juni 2026."
+    }
+  ]
+}

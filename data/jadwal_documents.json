@@ -1,0 +1,76 @@
+[
+  {
+    "tahun": 2026,
+    "createdAt": 1782345993194,
+    "bulan": 5,
+    "judul": "Podcast 26 Juni 2026",
+    "isActive": false,
+    "id": "jdw_1782345993194",
+    "seragamRules": {
+      "seragamTunggal": "PDH HITAM / BAWAH HITAM",
+      "mode": "tunggal"
+    }
+  },
+  {
+    "bulan": 5,
+    "judul": "Penyiapan Ruang Ruang Podcast",
+    "createdAt": 1782346260725,
+    "tahun": 2026,
+    "isActive": false,
+    "seragamRules": {
+      "seragamTunggal": "PDH HITAM / BAWAH HITAM",
+      "mode": "tunggal"
+    },
+    "id": "jdw_1782346260725"
+  },
+  {
+    "isActive": false,
+    "id": "jdw_1782347866928",
+    "tahun": 2026,
+    "createdAt": 1782347866928,
+    "bulan": 5,
+    "judul": "Piket MPP"
+  },
+  {
+    "id": "jdw_1782389972800",
+    "suratTugasId": "st_1782389972798",
+    "uraianTugas": "Tugas  kedinasan  di  rumah/tempat  tinggal  yang  menjadi  lokasi domisili pegawai ASN\n\nZoom Monitoring Berkala :\nMeeting ID: 303 220 9679\nPasscode: WNG2026",
+    "judul": "Work From Home/WFH",
+    "createdAt": 1782389972800,
+    "isActive": false,
+    "seragamRules": {
+      "seragamTunggal": "-",
+      "mode": "tunggal"
+    },
+    "bulan": 5,
+    "tahun": 2026
+  },
+  {
+    "suratTugasId": "st_1782609692520",
+    "id": "jdw_1782609459347",
+    "tahun": 2026,
+    "createdAt": 1782609459347,
+    "judul": "PELAYANAN PUBLIK DI MALL PELAYANAN PUBLIK ( MPP )",
+    "uraianTugas": "Bahwa dalam rangka untuk meningkatkan pelayanan public kepada Masyarakat, pemilih dan partai politik, perlu untuk memperluas akses layanan publik di tempat-tempat umum salah satunya di Mall Pelayanan Publik Kabupaten Wonogiri.\n\nCatatan Penting :\n1. Baju yang dikenakan adalah sesuai jadwal seragam harian.\n2. Waktu pelaksanaan jam 09.00 - 15.00 Wib.\n3. Apabila pada saat jadwal tugas ada keperluan yang tidak bisa ditinggalkan dapat dikomunikasikan dengan pengganti.\n4. Koordinator penyiapan data dan pelayanan informasi di kantor.",
+    "bulan": 6
+  },
+  {
+    "tahun": 2026,
+    "bulan": 6,
+    "seragamRules": {
+      "mode": "tunggal",
+      "seragamTunggal": "-"
+    },
+    "externalLinks": [
+      {
+        "label": "Link Zoom",
+        "url": "https://us05web.zoom.us/j/3032209679?pwd=3xluxULJS2MLJ8K0qosyiNUPf3m6tR.1&omn=88647865993"
+      }
+    ],
+    "createdAt": 1782644261215,
+    "uraianTugas": "Tugas  kedinasan  di  rumah/tempat  tinggal  yang  menjadi  lokasi domisili pegawai ASN\n\nZoom Monitoring Berkala :\nMeeting ID: 303 220 9679\nPasscode: WNG2026",
+    "judul": "Work From Home/WFH",
+    "suratTugasId": "st_1782647581405",
+    "id": "jdw_1782644261215"
+  }
+]

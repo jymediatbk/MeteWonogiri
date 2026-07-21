@@ -1,0 +1,99 @@
+{
+  "presensiConfig": {
+    "checkOutStartJumat": "16:30",
+    "checkOutEndJumat": "21:00",
+    "faceMatchThreshold": 0.45,
+    "cameraResolution": "rendah",
+    "disabledDaysOfWeek": [
+      0,
+      6
+    ],
+    "maxDistanceMeters": 500,
+    "checkInStart": "03:00",
+    "disabledDates": [],
+    "checkInEnd": "11:59",
+    "checkOutStart": "16:00",
+    "method": "selfie",
+    "longitude": 110.91229994304184,
+    "checkOutEnd": "21:00",
+    "latitude": -7.806880109836721
+  },
+  "contactVisibility": {
+    "supportRoles": {
+      "users": [],
+      "roles": [
+        "Pegawai Pendukung"
+      ]
+    },
+    "mainRoles": {
+      "users": [],
+      "roles": [
+        "Sekretaris",
+        "Staf Pelaksana",
+        "Kepala Subbagian",
+        "Pegawai",
+        "Jagat saksana"
+      ]
+    }
+  },
+  "operatorFeatures": {
+    "userdata": false,
+    "registry": false,
+    "whatsapp": false,
+    "chats": false,
+    "maintenance": false,
+    "security_gcs": false
+  },
+  "chatPollingInterval": 120000,
+  "autoLogoutMinutes": 30,
+  "needsChangePassword": false,
+  "maintenanceMode": {
+    "startTime": "",
+    "allowedUsers": [
+      "jupridh",
+      "staf_Hartanto",
+      "ariayudha",
+      "Agung",
+      "Subumum",
+      "alfi_ajah"
+    ],
+    "durationHours": 0,
+    "endTime": "",
+    "type": "indefinite",
+    "enabled": false,
+    "schedules": [
+      {
+        "type": "recurring",
+        "daysOfWeek": [
+          0
+        ],
+        "id": "1783106026854",
+        "enabled": false,
+        "startTime": "",
+        "name": "Minggu",
+        "recurringStartTime": "00:01",
+        "recurringEndTime": "09:00",
+        "endTime": ""
+      },
+      {
+        "enabled": true,
+        "id": "1783106239202",
+        "daysOfWeek": [
+          6
+        ],
+        "type": "recurring",
+        "endTime": "",
+        "recurringEndTime": "07:00",
+        "recurringStartTime": "00:10",
+        "name": "Sabtu",
+        "startTime": ""
+      }
+    ],
+    "durationMinutes": 0
+  },
+  "globalNotification": {
+    "type": "info",
+    "message": "",
+    "enabled": false
+  }
+}

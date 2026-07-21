@@ -1,0 +1,38 @@
+[
+  {
+    "status": "sent",
+    "groupId": "wa-group-c56080a3",
+    "id": "wa-sched-1919fbab",
+    "message": "Halo {{nama}},\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+    "createdAt": "2026-06-18T01:29:02.575Z",
+    "scheduledTime": "2026-06-18T01:30:00.000Z",
+    "specificRecipientIds": []
+  },
+  {
+    "createdAt": "2026-06-18T01:17:54.505Z",
+    "message": "Halo {{nama}},\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam.",
+    "specificRecipientIds": [],
+    "scheduledTime": "2026-06-18T01:20:00.000Z",
+    "status": "sent",
+    "groupId": "wa-group-950ac32f",
+    "id": "wa-sched-adb0ae4b"
+  },
+  {
+    "scheduledTime": "2026-06-16T13:28:00.000Z",
+    "specificRecipientIds": [],
+    "message": "Halo {{nama}}\n\nUntuk mengantisipasi jadwal absensi yang dimajukan menjadi pukul 08.15 WIB, saya harap peserta sudah bersiap dan masuk ke tautan Zoom sejak pukul 07.30 WIB guna memastikan kelancaran kehadiran.\n\n",
+    "createdAt": "2026-06-16T13:26:44.453Z",
+    "groupId": "wa-group-37253896",
+    "id": "wa-sched-b7db8c9c",
+    "status": "sent"
+  },
+  {
+    "id": "wa-sched-c3b8898b",
+    "groupId": "wa-group-c56080a3",
+    "status": "sent",
+    "specificRecipientIds": [],
+    "scheduledTime": "2026-06-18T01:15:00.000Z",
+    "createdAt": "2026-06-18T01:14:00.194Z",
+    "message": "Halo {{nama}},\n\nAplikasi Mete sedang dalam tahap uji fungsionalitas dan uji beban untuk memastikan sistem mampu memproses data besar dan menangani banyak pengguna dengan lancar.\n\nHarap diperhatikan bahwa seluruh data yang Anda unggah hanya akan disimpan selama 48 jam."
+  }
+]
